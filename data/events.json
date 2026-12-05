@@ -1,208 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T19:27:55.956Z",
+  "generated_at": "2026-12-05T00:51:01.261Z",
   "timezone": "Asia/Tokyo",
   "mode": "delta",
   "source_total": 47,
   "source_crawled": 47,
   "crawl_error_sources": 0,
-  "event_total": 505,
-  "event_today": 16,
+  "event_total": 504,
+  "event_today": 22,
   "quality_threshold": 0.56,
   "quality_threshold_heuristic": 0.58,
   "events": [
-    {
-      "id": "fc1ff046cb16d19999a8",
-      "title": "すてっぷの手仕事展",
-      "start_date": "2026-12-02",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "10:00",
-      "end_time": "17:00",
-      "all_day": false,
-      "venue": "SCARTSモールA",
-      "venue_address": "",
-      "summary": "2026年12月2日（水）・3日（木） 2日(水)10:00-17:00 3日(木)10:00-15:00",
-      "flyer_image_url": "https://www.sapporo-community-plaza.jp/img/plaza_ogp_ss.png",
-      "detail_url": "https://www.sapporo-community-plaza.jp/event.php?num=5533",
-      "source_id": "www-sapporo-community-plaza-jp-event-php",
-      "source_name": "札幌市民交流プラザ",
-      "source_url": "https://www.sapporo-community-plaza.jp/event.php",
-      "source_category": "文化複合施設（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-02T15:01:33.596Z",
-      "quality_score": 0.95
-    },
-    {
-      "id": "ae4186ae0924ebbfaef4",
-      "title": "札幌大谷大学芸術学部音楽学科 第21回定期演奏会",
-      "start_date": "2026-12-02",
-      "end_date": "",
-      "open_time": "18:00",
-      "start_time": "18:30",
-      "end_time": "20:40",
-      "all_day": false,
-      "venue": "札幌コンサートホール Kitara 大ホール",
-      "venue_address": "札幌市中央区中島公園1番15号",
-      "summary": "大ホール 2026年12月2日(水曜日) 18:00開場 18:30開演 20:40終演予定",
-      "flyer_image_url": "https://www.kitara-sapporo.or.jp/og-image.jpg",
-      "detail_url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7436",
-      "source_id": "www-kitara-sapporo-or-jp-event",
-      "source_name": "札幌コンサートホール Kitara",
-      "source_url": "https://www.kitara-sapporo.or.jp/event/",
-      "source_category": "コンサートホール（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-01T08:28:50.054Z",
-      "quality_score": 1
-    },
-    {
-      "id": "482d2e11bd33b4da9519",
-      "title": "ヤングスキニー ゲスト：超☆社会的サンダル 老いてもヤングスキニーツアー vol.7",
-      "start_date": "2026-12-02",
-      "end_date": "",
-      "open_time": "18:00",
-      "start_time": "19:00",
-      "end_time": "",
-      "all_day": false,
-      "venue": "PENNY LANE24",
-      "venue_address": "",
-      "summary": "2026年12月2日【水】 老いてもヤングスキニーツアー vol.7 ヤングスキニー ゲスト：超☆社会的サンダル 開場 / 開演 18:00 / 19:00 チケット発売 前売り ¥5,500 L-code/P-code / イープラス /スタンディング/ドリンク代別途¥600/未就学児入場不可/ ◆詳しくは、スマッシュイースト HPをご確認ください。 お問い合わせ SMASH EAST 011-261-5569 URL http:/…",
-      "flyer_image_url": "https://www.pl24.jp/img/schedule/26/1202.jpg",
-      "detail_url": "http://smash-east.com/",
-      "source_id": "www-pl24-jp-schedule-html",
-      "source_name": "PENNY LANE24",
-      "source_url": "https://www.pl24.jp/schedule.html",
-      "source_category": "ライブハウス（会場公式）",
-      "source_priority": "B",
-      "source_priority_score": 2,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:52.428Z",
-      "quality_score": 0.71
-    },
-    {
-      "id": "cacad49bd5fe9628687d",
-      "title": "（火）夜公演 H ZETTRIO with YUCCO MILLER ステージレポート – SAPPORO CITY JAZZ",
-      "start_date": "2026-12-02",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "札幌市内会場",
-      "venue_address": "〒005-0864 北海道札幌市南区芸術の森2丁目75 札幌芸術の森事業課内",
-      "summary": "12/1（火）夜公演 H ZETTRIO with YUCCO MILLER ステージレポート – SAPPORO CITY JAZZ JP / EN NEWS LIVE & EVENT 2026 MAIN CONTENTS PARK JAZZ LIVE PARK JAZZ LIVE CONTEST NORTH JAM SESSION THEATER JAZZ LIVE ABOUT PHOTO / MOVIE JAZZ SAVERS …",
-      "flyer_image_url": "https://sapporocityjazz.jp/wp/wp-content/themes/scj2026/assets/images/ogp.png",
-      "detail_url": "https://sapporocityjazz.jp/2026/12/02/3946/",
-      "source_id": "sapporocityjazz-jp",
-      "source_name": "SAPPORO CITY JAZZ",
-      "source_url": "https://sapporocityjazz.jp/",
-      "source_category": "音楽フェス（一次）",
-      "source_priority": "A",
-      "source_priority_score": 3,
-      "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:48.279Z",
-      "quality_score": 0.81
-    },
-    {
-      "id": "084969f553e003f79877",
-      "title": "（水）夜公演 ジミーオールスターズ Special guest 鈴木聖美 ステージレポート – SAPPORO CITY JAZZ",
-      "start_date": "2026-12-02",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "札幌市内会場",
-      "venue_address": "〒005-0864 北海道札幌市南区芸術の森2丁目75 札幌芸術の森事業課内",
-      "summary": "12/2（水）夜公演 ジミーオールスターズ Special guest 鈴木聖美 ステージレポート – SAPPORO CITY JAZZ JP / EN NEWS LIVE & EVENT 2026 MAIN CONTENTS PARK JAZZ LIVE PARK JAZZ LIVE CONTEST NORTH JAM SESSION THEATER JAZZ LIVE ABOUT PHOTO / MOVIE JAZZ SAVER…",
-      "flyer_image_url": "https://sapporocityjazz.jp/wp/wp-content/themes/scj2026/assets/images/ogp.png",
-      "detail_url": "https://sapporocityjazz.jp/2026/12/02/3966/",
-      "source_id": "sapporocityjazz-jp",
-      "source_name": "SAPPORO CITY JAZZ",
-      "source_url": "https://sapporocityjazz.jp/",
-      "source_category": "音楽フェス（一次）",
-      "source_priority": "A",
-      "source_priority_score": 3,
-      "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:48.278Z",
-      "quality_score": 0.81
-    },
-    {
-      "id": "c278dd0a8381902ffcef",
-      "title": "豊平川の産卵環境改善場所にサケ現る！",
-      "start_date": "2026-12-02",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "大通公園",
-      "venue_address": "〒005-0017 札幌市南区真駒内公園2-1",
-      "summary": "今年の豊平川はサケの遡上が非常に少ない状況が続いていますが、9月に市民や企業の皆さまと協力して産卵環境の改善を行った分流で、ついにサケの姿を確認することができました！ 遡上前に行った「ツルヨシ除去」の取り組み 自然産卵か [&hellip;]...",
-      "flyer_image_url": "https://salmon-museum.jp/wp-content/uploads/2026/12/2ce47a61086a862af257baf1d5370b67-640x481.jpg",
-      "detail_url": "https://salmon-museum.jp/2026/12/02/41468",
-      "source_id": "odori-park-jp",
-      "source_name": "大通公園",
-      "source_url": "https://odori-park.jp/",
-      "source_category": "地域公式（公園運営）",
-      "source_priority": "A",
-      "source_priority_score": 3,
-      "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:35.826Z",
-      "quality_score": 0.81
-    },
-    {
-      "id": "79f49dea6e2e31429241",
-      "title": "図書館のデータベース使ってみませんか？～ネット検索では見つからない情報を手に入れよう！～",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-16",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "札幌市図書・情報館２階 データベース席",
-      "venue_address": "",
-      "summary": "2026年12月2日（水）、2026年12月16日（水） 12月2日（水） 15時00分～ 12月16日（水） 18時30分～ ※お時間は30分程度です",
-      "flyer_image_url": "https://www.sapporo-community-plaza.jp/upimg/20251015181723-1.jpg",
-      "detail_url": "https://www.sapporo-community-plaza.jp/event.php?num=4760",
-      "source_id": "www-sapporo-community-plaza-jp-event-php",
-      "source_name": "札幌市民交流プラザ",
-      "source_url": "https://www.sapporo-community-plaza.jp/event.php",
-      "source_category": "文化複合施設（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.453Z",
-      "quality_score": 0.8
-    },
-    {
-      "id": "506697affd95c43b0332",
-      "title": "【ランニングコース】スピード練習",
-      "start_date": "2026-12-02",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "つどーむ",
-      "venue_address": "札幌市東区栄町885番地1",
-      "summary": "【ランニングコース】スピード練習（18:00～21:00）",
-      "flyer_image_url": "",
-      "detail_url": "https://www.sapporo-sport.jp/tsudome/calendar/?ty=2026&tm=12#d2",
-      "source_id": "www-sapporo-sport-jp-tsudome-calendar",
-      "source_name": "つどーむ（札幌市スポーツ協会）",
-      "source_url": "https://www.sapporo-sport.jp/tsudome/calendar/",
-      "source_category": "市スポーツ施設（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.410Z",
-      "quality_score": 0.6
-    },
     {
       "id": "585c95f4f2f75dd260c3",
       "title": "滋慶学園COMグルーブ 明日への扉 Hospital Of Miracle 札幌公演",
@@ -272,7 +80,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.572Z",
+      "updated_at": "2026-12-05T00:50:43.547Z",
       "quality_score": 0.78
     },
     {
@@ -296,7 +104,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:35.525Z",
+      "updated_at": "2026-12-05T00:50:44.458Z",
       "quality_score": 0.81
     },
     {
@@ -368,7 +176,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.454Z",
+      "updated_at": "2026-12-05T00:50:33.515Z",
       "quality_score": 0.95
     },
     {
@@ -440,7 +248,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.454Z",
+      "updated_at": "2026-12-05T00:50:33.514Z",
       "quality_score": 0.9
     },
     {
@@ -560,7 +368,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.455Z",
+      "updated_at": "2026-12-05T00:50:33.515Z",
       "quality_score": 0.8
     },
     {
@@ -608,7 +416,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.679Z",
       "quality_score": 0.65
     },
     {
@@ -632,7 +440,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.770Z",
+      "updated_at": "2026-12-05T00:50:53.998Z",
       "quality_score": 0.61
     },
     {
@@ -680,7 +488,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.456Z",
+      "updated_at": "2026-12-05T00:50:33.517Z",
       "quality_score": 0.98
     },
     {
@@ -704,7 +512,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.457Z",
+      "updated_at": "2026-12-05T00:50:33.518Z",
       "quality_score": 0.98
     },
     {
@@ -728,7 +536,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:18.445Z",
+      "updated_at": "2026-12-05T00:50:25.029Z",
       "quality_score": 0.94
     },
     {
@@ -752,7 +560,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.456Z",
+      "updated_at": "2026-12-05T00:50:33.517Z",
       "quality_score": 0.98
     },
     {
@@ -776,7 +584,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.038Z",
+      "updated_at": "2026-12-05T00:50:34.548Z",
       "quality_score": 1
     },
     {
@@ -800,7 +608,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.457Z",
+      "updated_at": "2026-12-05T00:50:33.518Z",
       "quality_score": 0.98
     },
     {
@@ -824,7 +632,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.038Z",
+      "updated_at": "2026-12-05T00:50:34.547Z",
       "quality_score": 1
     },
     {
@@ -848,7 +656,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.579Z",
+      "updated_at": "2026-12-05T00:50:43.555Z",
       "quality_score": 0.78
     },
     {
@@ -872,7 +680,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.953Z",
+      "updated_at": "2026-12-05T00:50:22.466Z",
       "quality_score": 1
     },
     {
@@ -896,7 +704,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.013Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.74
     },
     {
@@ -920,7 +728,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:55.928Z",
+      "updated_at": "2026-12-05T00:51:01.227Z",
       "quality_score": 0.71
     },
     {
@@ -944,7 +752,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.038Z",
+      "updated_at": "2026-12-05T00:50:34.549Z",
       "quality_score": 1
     },
     {
@@ -968,7 +776,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.455Z",
+      "updated_at": "2026-12-05T00:50:33.516Z",
       "quality_score": 0.88
     },
     {
@@ -992,7 +800,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:20.918Z",
+      "updated_at": "2026-12-05T00:50:28.415Z",
       "quality_score": 0.84
     },
     {
@@ -1016,7 +824,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:30.753Z",
+      "updated_at": "2026-12-05T00:50:39.163Z",
       "quality_score": 0.81
     },
     {
@@ -1040,8 +848,32 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:30.753Z",
+      "updated_at": "2026-12-05T00:50:39.162Z",
       "quality_score": 0.81
+    },
+    {
+      "id": "d7f505a64bc1eb919203",
+      "title": "市民参加型ワークショップ「能楽大連吟札幌」",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "札幌市教育文化会館 研修室401",
+      "venue_address": "",
+      "summary": "2026年12月5日（土） 2026年12月6日（日） 2026年12月7日（月） 2026年12月8日（火） 2026年12月9日（水） 2026年12月10日（木） 2026年12月11日（金） 2026年12月12日（土） 2026年12月13日（日） 2026年12月14日（月） 2026年12月15日（火） 2026年12月16日（水） 2026年12月17日（木） 2026年12月18日（金） 2026年12月19日（土）…",
+      "flyer_image_url": "https://www.kyobun.org/upimg/e20260804110855_2.jpg",
+      "detail_url": "https://www.kyobun.org/event_schedule.html?id=12043&k=lst&ym=202612",
+      "source_id": "www-kyobun-org-event-schedule-html",
+      "source_name": "札幌市教育文化会館",
+      "source_url": "https://www.kyobun.org/event_schedule.html",
+      "source_category": "公共ホール（会場公式）",
+      "source_priority": "A",
+      "source_priority_score": 3,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-05T00:50:35.919Z",
+      "quality_score": 0.77
     },
     {
       "id": "9d5790403b980d6d692d",
@@ -1064,7 +896,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.679Z",
       "quality_score": 0.65
     },
     {
@@ -1088,7 +920,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.410Z",
+      "updated_at": "2026-12-05T00:50:26.789Z",
       "quality_score": 0.64
     },
     {
@@ -1112,7 +944,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.770Z",
+      "updated_at": "2026-12-05T00:50:53.998Z",
       "quality_score": 0.61
     },
     {
@@ -1160,7 +992,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.038Z",
+      "updated_at": "2026-12-05T00:50:34.549Z",
       "quality_score": 1
     },
     {
@@ -1184,7 +1016,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.013Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.78
     },
     {
@@ -1208,7 +1040,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.581Z",
+      "updated_at": "2026-12-05T00:50:43.558Z",
       "quality_score": 0.78
     },
     {
@@ -1232,7 +1064,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:55.929Z",
+      "updated_at": "2026-12-05T00:51:01.227Z",
       "quality_score": 0.71
     },
     {
@@ -1256,7 +1088,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -1280,7 +1112,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.013Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.74
     },
     {
@@ -1304,7 +1136,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:54.213Z",
+      "updated_at": "2026-12-05T00:50:59.301Z",
       "quality_score": 0.71
     },
     {
@@ -1328,7 +1160,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.038Z",
+      "updated_at": "2026-12-05T00:50:34.549Z",
       "quality_score": 1
     },
     {
@@ -1352,7 +1184,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.458Z",
+      "updated_at": "2026-12-05T00:50:33.520Z",
       "quality_score": 0.76
     },
     {
@@ -1376,7 +1208,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.679Z",
       "quality_score": 0.65
     },
     {
@@ -1400,7 +1232,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.770Z",
+      "updated_at": "2026-12-05T00:50:53.999Z",
       "quality_score": 0.61
     },
     {
@@ -1424,7 +1256,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -1448,7 +1280,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.74
     },
     {
@@ -1472,7 +1304,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.74
     },
     {
@@ -1496,7 +1328,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.471Z",
+      "updated_at": "2026-12-05T00:50:33.545Z",
       "quality_score": 0.8
     },
     {
@@ -1520,7 +1352,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.65
     },
     {
@@ -1544,7 +1376,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:53.999Z",
       "quality_score": 0.61
     },
     {
@@ -1568,7 +1400,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:53.999Z",
       "quality_score": 0.61
     },
     {
@@ -1592,7 +1424,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.039Z",
+      "updated_at": "2026-12-05T00:50:34.550Z",
       "quality_score": 1
     },
     {
@@ -1616,7 +1448,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.038Z",
+      "updated_at": "2026-12-05T00:50:34.549Z",
       "quality_score": 1
     },
     {
@@ -1640,7 +1472,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:30.753Z",
+      "updated_at": "2026-12-05T00:50:39.163Z",
       "quality_score": 0.81
     },
     {
@@ -1664,7 +1496,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.460Z",
+      "updated_at": "2026-12-05T00:50:33.523Z",
       "quality_score": 0.8
     },
     {
@@ -1688,7 +1520,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.460Z",
+      "updated_at": "2026-12-05T00:50:33.525Z",
       "quality_score": 0.8
     },
     {
@@ -1712,7 +1544,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.410Z",
+      "updated_at": "2026-12-05T00:50:26.789Z",
       "quality_score": 0.6
     },
     {
@@ -1736,7 +1568,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.954Z",
+      "updated_at": "2026-12-05T00:50:22.469Z",
       "quality_score": 1
     },
     {
@@ -1760,7 +1592,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.039Z",
+      "updated_at": "2026-12-05T00:50:34.550Z",
       "quality_score": 1
     },
     {
@@ -1784,7 +1616,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.74
     },
     {
@@ -1808,7 +1640,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.74
     },
     {
@@ -1832,7 +1664,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:55.929Z",
+      "updated_at": "2026-12-05T00:51:01.228Z",
       "quality_score": 0.71
     },
     {
@@ -1856,7 +1688,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:17.445Z",
+      "updated_at": "2026-12-05T00:50:23.419Z",
       "quality_score": 0.99
     },
     {
@@ -1880,7 +1712,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -1904,7 +1736,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.74
     },
     {
@@ -1928,7 +1760,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -1952,7 +1784,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.78
     },
     {
@@ -1976,7 +1808,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.955Z",
+      "updated_at": "2026-12-05T00:50:22.469Z",
       "quality_score": 1
     },
     {
@@ -2000,7 +1832,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.460Z",
+      "updated_at": "2026-12-05T00:50:33.526Z",
       "quality_score": 0.76
     },
     {
@@ -2024,7 +1856,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:53.999Z",
       "quality_score": 0.61
     },
     {
@@ -2048,7 +1880,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.955Z",
+      "updated_at": "2026-12-05T00:50:22.470Z",
       "quality_score": 1
     },
     {
@@ -2096,7 +1928,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.039Z",
+      "updated_at": "2026-12-05T00:50:34.550Z",
       "quality_score": 1
     },
     {
@@ -2120,7 +1952,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.039Z",
+      "updated_at": "2026-12-05T00:50:34.551Z",
       "quality_score": 1
     },
     {
@@ -2144,7 +1976,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.584Z",
+      "updated_at": "2026-12-05T00:50:43.561Z",
       "quality_score": 0.78
     },
     {
@@ -2168,7 +2000,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.78
     },
     {
@@ -2192,7 +2024,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.74
     },
     {
@@ -2216,7 +2048,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:54.213Z",
+      "updated_at": "2026-12-05T00:50:59.301Z",
       "quality_score": 0.91
     },
     {
@@ -2240,7 +2072,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.260Z",
       "quality_score": 0.74
     },
     {
@@ -2264,7 +2096,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -2288,7 +2120,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:52.428Z",
+      "updated_at": "2026-12-05T00:50:57.694Z",
       "quality_score": 0.71
     },
     {
@@ -2312,7 +2144,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:55.929Z",
+      "updated_at": "2026-12-05T00:51:01.228Z",
       "quality_score": 0.71
     },
     {
@@ -2336,7 +2168,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.461Z",
+      "updated_at": "2026-12-05T00:50:33.528Z",
       "quality_score": 0.88
     },
     {
@@ -2360,7 +2192,31 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.462Z",
+      "updated_at": "2026-12-05T00:50:33.529Z",
+      "quality_score": 0.8
+    },
+    {
+      "id": "c2dce30904547bd01c10",
+      "title": "中古車ザ・バーゲン",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "アクセスサッポロ",
+      "venue_address": "札幌市白石区流通センター4丁目3-55",
+      "summary": "中古車ザ・バーゲン",
+      "flyer_image_url": "",
+      "detail_url": "https://www.axes.or.jp/event_calendar/event_detail.php?input[event_id]=452",
+      "source_id": "www-axes-or-jp",
+      "source_name": "アクセスサッポロ",
+      "source_url": "https://www.axes.or.jp/",
+      "source_category": "展示会場（会場公式）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-05T00:50:28.415Z",
       "quality_score": 0.8
     },
     {
@@ -2384,7 +2240,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.461Z",
+      "updated_at": "2026-12-05T00:50:33.528Z",
       "quality_score": 0.8
     },
     {
@@ -2408,7 +2264,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.461Z",
+      "updated_at": "2026-12-05T00:50:33.527Z",
       "quality_score": 0.76
     },
     {
@@ -2432,7 +2288,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:53.999Z",
       "quality_score": 0.61
     },
     {
@@ -2456,7 +2312,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:55.930Z",
+      "updated_at": "2026-12-05T00:51:01.229Z",
       "quality_score": 0.71
     },
     {
@@ -2480,7 +2336,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -2504,7 +2360,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.958Z",
+      "updated_at": "2026-12-05T00:50:22.473Z",
       "quality_score": 1
     },
     {
@@ -2528,7 +2384,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.958Z",
+      "updated_at": "2026-12-05T00:50:22.474Z",
       "quality_score": 1
     },
     {
@@ -2552,7 +2408,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.78
     },
     {
@@ -2576,7 +2432,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:55.930Z",
+      "updated_at": "2026-12-05T00:51:01.229Z",
       "quality_score": 0.71
     },
     {
@@ -2600,7 +2456,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.039Z",
+      "updated_at": "2026-12-05T00:50:34.551Z",
       "quality_score": 1
     },
     {
@@ -2624,7 +2480,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.958Z",
+      "updated_at": "2026-12-05T00:50:22.473Z",
       "quality_score": 1
     },
     {
@@ -2648,7 +2504,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -2672,7 +2528,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
     },
     {
@@ -2696,7 +2552,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
     },
     {
@@ -2720,7 +2576,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.65
     },
     {
@@ -2744,7 +2600,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.410Z",
+      "updated_at": "2026-12-05T00:50:26.790Z",
       "quality_score": 0.64
     },
     {
@@ -2768,7 +2624,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:53.999Z",
       "quality_score": 0.61
     },
     {
@@ -2792,7 +2648,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:54.213Z",
+      "updated_at": "2026-12-05T00:50:59.302Z",
       "quality_score": 0.71
     },
     {
@@ -2816,7 +2672,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
     },
     {
@@ -2840,7 +2696,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.462Z",
+      "updated_at": "2026-12-05T00:50:33.530Z",
       "quality_score": 0.8
     },
     {
@@ -2864,7 +2720,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.463Z",
+      "updated_at": "2026-12-05T00:50:33.531Z",
       "quality_score": 0.8
     },
     {
@@ -2888,7 +2744,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:46.943Z",
+      "updated_at": "2026-12-05T00:50:52.718Z",
       "quality_score": 0.61
     },
     {
@@ -2912,7 +2768,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:53.999Z",
       "quality_score": 0.61
     },
     {
@@ -2936,7 +2792,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.039Z",
+      "updated_at": "2026-12-05T00:50:34.551Z",
       "quality_score": 1
     },
     {
@@ -2960,7 +2816,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.039Z",
+      "updated_at": "2026-12-05T00:50:34.551Z",
       "quality_score": 1
     },
     {
@@ -2984,7 +2840,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.464Z",
+      "updated_at": "2026-12-05T00:50:33.531Z",
       "quality_score": 0.98
     },
     {
@@ -3008,7 +2864,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.465Z",
+      "updated_at": "2026-12-05T00:50:33.534Z",
       "quality_score": 0.98
     },
     {
@@ -3032,7 +2888,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.465Z",
+      "updated_at": "2026-12-05T00:50:33.533Z",
       "quality_score": 0.8
     },
     {
@@ -3056,7 +2912,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.465Z",
+      "updated_at": "2026-12-05T00:50:33.533Z",
       "quality_score": 0.76
     },
     {
@@ -3080,7 +2936,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.410Z",
+      "updated_at": "2026-12-05T00:50:26.790Z",
       "quality_score": 0.6
     },
     {
@@ -3104,7 +2960,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.959Z",
+      "updated_at": "2026-12-05T00:50:22.474Z",
       "quality_score": 1
     },
     {
@@ -3128,7 +2984,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -3152,7 +3008,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
     },
     {
@@ -3176,12 +3032,12 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.466Z",
+      "updated_at": "2026-12-05T00:50:33.534Z",
       "quality_score": 0.88
     },
     {
-      "id": "23b42d1c928bfa9b188b",
-      "title": "PASS THE ART",
+      "id": "178702530a7be588b676",
+      "title": "PASS THE ART／唯美-皐月恵版画展-／mocha展-星しるべ-",
       "start_date": "2026-12-17",
       "end_date": "2026-12-21",
       "open_time": "",
@@ -3190,7 +3046,7 @@
       "all_day": true,
       "venue": "アクセスサッポロ",
       "venue_address": "札幌市白石区流通センター4丁目3-55",
-      "summary": "PASS THE ART",
+      "summary": "PASS THE ART／唯美-皐月恵版画展-／mocha展-星しるべ-",
       "flyer_image_url": "",
       "detail_url": "https://www.axes.or.jp/event_calendar/event_detail.php?input[event_id]=367",
       "source_id": "www-axes-or-jp",
@@ -3200,8 +3056,8 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:20.918Z",
-      "quality_score": 0.8
+      "updated_at": "2026-12-05T00:50:28.415Z",
+      "quality_score": 0.84
     },
     {
       "id": "832b71d7bb8ea62d0df8",
@@ -3224,7 +3080,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.466Z",
+      "updated_at": "2026-12-05T00:50:33.535Z",
       "quality_score": 0.8
     },
     {
@@ -3248,7 +3104,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.467Z",
+      "updated_at": "2026-12-05T00:50:33.535Z",
       "quality_score": 0.76
     },
     {
@@ -3272,7 +3128,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -3296,7 +3152,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.040Z",
+      "updated_at": "2026-12-05T00:50:34.551Z",
       "quality_score": 1
     },
     {
@@ -3320,7 +3176,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.589Z",
+      "updated_at": "2026-12-05T00:50:43.567Z",
       "quality_score": 0.78
     },
     {
@@ -3344,7 +3200,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
     },
     {
@@ -3368,7 +3224,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:55.930Z",
+      "updated_at": "2026-12-05T00:51:01.230Z",
       "quality_score": 0.71
     },
     {
@@ -3392,7 +3248,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.78
     },
     {
@@ -3416,7 +3272,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
     },
     {
@@ -3440,7 +3296,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.040Z",
+      "updated_at": "2026-12-05T00:50:34.552Z",
       "quality_score": 1
     },
     {
@@ -3464,7 +3320,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.467Z",
+      "updated_at": "2026-12-05T00:50:33.536Z",
       "quality_score": 0.8
     },
     {
@@ -3488,7 +3344,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.467Z",
+      "updated_at": "2026-12-05T00:50:33.536Z",
       "quality_score": 0.64
     },
     {
@@ -3512,7 +3368,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:53.999Z",
       "quality_score": 0.61
     },
     {
@@ -3536,7 +3392,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:17.734Z",
+      "updated_at": "2026-12-05T00:50:24.160Z",
       "quality_score": 0.94
     },
     {
@@ -3560,7 +3416,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.040Z",
+      "updated_at": "2026-12-05T00:50:34.552Z",
       "quality_score": 1
     },
     {
@@ -3584,7 +3440,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:54.213Z",
+      "updated_at": "2026-12-05T00:50:59.302Z",
       "quality_score": 0.71
     },
     {
@@ -3608,7 +3464,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.040Z",
+      "updated_at": "2026-12-05T00:50:34.552Z",
       "quality_score": 1
     },
     {
@@ -3632,7 +3488,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.468Z",
+      "updated_at": "2026-12-05T00:50:33.537Z",
       "quality_score": 0.98
     },
     {
@@ -3656,7 +3512,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.468Z",
+      "updated_at": "2026-12-05T00:50:33.538Z",
       "quality_score": 0.98
     },
     {
@@ -3680,7 +3536,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.78
     },
     {
@@ -3704,7 +3560,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.78
     },
     {
@@ -3728,7 +3584,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.469Z",
+      "updated_at": "2026-12-05T00:50:33.539Z",
       "quality_score": 0.98
     },
     {
@@ -3752,7 +3608,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.468Z",
+      "updated_at": "2026-12-05T00:50:33.537Z",
       "quality_score": 0.76
     },
     {
@@ -3776,8 +3632,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.469Z",
+      "updated_at": "2026-12-05T00:50:33.539Z",
       "quality_score": 0.76
+    },
+    {
+      "id": "a25fe79254de0968de48",
+      "title": "クラフトギャラリー VESTPOCKET \"静かな冬、白い森\"",
+      "start_date": "2026-12-19",
+      "end_date": "2027-03-14",
+      "open_time": "10:00",
+      "start_time": "",
+      "end_time": "",
+      "all_day": false,
+      "venue": "札幌芸術の森工芸館内 クラフトギャラリー“ベストポケット”",
+      "venue_address": "〒005-0864 札幌市南区芸術の森2丁目75番地 駐車場",
+      "summary": "2026年12月19日(土)～2027年3月14日(日) ※土日祝のみ開場 / 10:00～16:00 / 札幌芸術の森工芸館内 クラフトギャラリー“ベストポケット”",
+      "flyer_image_url": "https://artpark.or.jp/wp-artpark/wp-content/uploads/2026/11/HP_main.jpg",
+      "detail_url": "https://artpark.or.jp/tenrankai-event/vestpocket_2026w/",
+      "source_id": "artpark-or-jp-tenrankai-events",
+      "source_name": "札幌芸術の森",
+      "source_url": "https://artpark.or.jp/tenrankai-events/",
+      "source_category": "文化施設（会場公式）",
+      "source_priority": "A",
+      "source_priority_score": 3,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-05T00:50:45.686Z",
+      "quality_score": 0.69
     },
     {
       "id": "1e7bacc8aee05249077e",
@@ -3800,31 +3680,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:48.288Z",
-      "quality_score": 0.61
-    },
-    {
-      "id": "5f4ceccf8a283db3cfaa",
-      "title": "クラフトギャラリー VESTPOCKET \"静かな冬、白い森\"",
-      "start_date": "2026-12-19",
-      "end_date": "2027-03-14",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "札幌芸術の森工芸館内 クラフトギャラリー“ベストポケット”",
-      "venue_address": "〒005-0864 札幌市南区芸術の森2丁目75番地 駐車場",
-      "summary": "2026年12月19日(土)～2027年3月14日(日) / 10:00～16:00 / 札幌芸術の森工芸館内 クラフトギャラリー“ベストポケット”",
-      "flyer_image_url": "https://artpark.or.jp/wp-artpark/wp-content/uploads/2026/11/HP_main.jpg",
-      "detail_url": "https://artpark.or.jp/tenrankai-event/vestpocket_2026w/",
-      "source_id": "artpark-or-jp-tenrankai-events",
-      "source_name": "札幌芸術の森",
-      "source_url": "https://artpark.or.jp/tenrankai-events/",
-      "source_category": "文化施設（会場公式）",
-      "source_priority": "A",
-      "source_priority_score": 3,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:37.817Z",
+      "updated_at": "2026-12-05T00:50:55.841Z",
       "quality_score": 0.61
     },
     {
@@ -3848,7 +3704,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:37.840Z",
+      "updated_at": "2026-12-05T00:50:45.717Z",
       "quality_score": 0.61
     },
     {
@@ -3872,7 +3728,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:29.961Z",
+      "updated_at": "2026-12-05T00:50:38.076Z",
       "quality_score": 0.61
     },
     {
@@ -3896,7 +3752,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:37.824Z",
+      "updated_at": "2026-12-05T00:50:45.695Z",
       "quality_score": 0.61
     },
     {
@@ -3920,7 +3776,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.411Z",
+      "updated_at": "2026-12-05T00:50:26.790Z",
       "quality_score": 0.6
     },
     {
@@ -3944,7 +3800,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:54.000Z",
       "quality_score": 0.57
     },
     {
@@ -3968,7 +3824,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:18.059Z",
+      "updated_at": "2026-12-05T00:50:24.285Z",
       "quality_score": 0.94
     },
     {
@@ -3992,7 +3848,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.471Z",
+      "updated_at": "2026-12-05T00:50:33.544Z",
       "quality_score": 0.98
     },
     {
@@ -4016,7 +3872,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.040Z",
+      "updated_at": "2026-12-05T00:50:34.552Z",
       "quality_score": 1
     },
     {
@@ -4040,7 +3896,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.959Z",
+      "updated_at": "2026-12-05T00:50:22.474Z",
       "quality_score": 1
     },
     {
@@ -4064,7 +3920,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -4088,7 +3944,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.040Z",
+      "updated_at": "2026-12-05T00:50:34.552Z",
       "quality_score": 1
     },
     {
@@ -4112,7 +3968,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.015Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.78
     },
     {
@@ -4136,7 +3992,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.591Z",
+      "updated_at": "2026-12-05T00:50:43.572Z",
       "quality_score": 0.78
     },
     {
@@ -4160,7 +4016,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
     },
     {
@@ -4184,7 +4040,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.471Z",
+      "updated_at": "2026-12-05T00:50:33.545Z",
       "quality_score": 0.98
     },
     {
@@ -4208,7 +4064,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.014Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
     },
     {
@@ -4232,7 +4088,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:54.213Z",
+      "updated_at": "2026-12-05T00:50:59.302Z",
       "quality_score": 0.71
     },
     {
@@ -4256,7 +4112,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.959Z",
+      "updated_at": "2026-12-05T00:50:22.474Z",
       "quality_score": 1
     },
     {
@@ -4280,7 +4136,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.015Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
     },
     {
@@ -4304,7 +4160,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.040Z",
+      "updated_at": "2026-12-05T00:50:34.553Z",
       "quality_score": 1
     },
     {
@@ -4328,7 +4184,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:30.753Z",
+      "updated_at": "2026-12-05T00:50:39.163Z",
       "quality_score": 0.81
     },
     {
@@ -4352,7 +4208,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.470Z",
+      "updated_at": "2026-12-05T00:50:33.542Z",
       "quality_score": 0.8
     },
     {
@@ -4376,7 +4232,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.470Z",
+      "updated_at": "2026-12-05T00:50:33.543Z",
       "quality_score": 0.64
     },
     {
@@ -4400,7 +4256,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:54.000Z",
       "quality_score": 0.61
     },
     {
@@ -4424,7 +4280,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.411Z",
+      "updated_at": "2026-12-05T00:50:26.790Z",
       "quality_score": 0.6
     },
     {
@@ -4448,7 +4304,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.639Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -4472,7 +4328,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.040Z",
+      "updated_at": "2026-12-05T00:50:34.553Z",
       "quality_score": 1
     },
     {
@@ -4496,7 +4352,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.040Z",
+      "updated_at": "2026-12-05T00:50:34.553Z",
       "quality_score": 1
     },
     {
@@ -4544,7 +4400,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.411Z",
+      "updated_at": "2026-12-05T00:50:26.790Z",
       "quality_score": 0.75
     },
     {
@@ -4568,7 +4424,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.920Z",
       "quality_score": 0.95
     },
     {
@@ -4592,7 +4448,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.015Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.78
     },
     {
@@ -4616,7 +4472,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:54.213Z",
+      "updated_at": "2026-12-05T00:50:59.302Z",
       "quality_score": 0.91
     },
     {
@@ -4640,8 +4496,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.015Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "8e589048cb3cade2a122",
+      "title": "加齢や障がいによる身体機能の変化と維持・向上について学んでみませんか？（令和8年度 第2回福祉人材ステップアップ講習会）",
+      "start_date": "2026-12-23",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "かでる2・7 会議室",
+      "venue_address": "札幌市中央区北2条西7丁目",
+      "summary": "",
+      "flyer_image_url": "",
+      "detail_url": "https://homepage.kaderu27.or.jp/event/news/if97lu00000000we.html",
+      "source_id": "homepage-kaderu27-or-jp-event-news-index-html",
+      "source_name": "かでる2・7",
+      "source_url": "https://homepage.kaderu27.or.jp/event/news/index.html",
+      "source_category": "公共施設（道）",
+      "source_priority": "A",
+      "source_priority_score": 3,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-05T00:50:36.989Z",
+      "quality_score": 0.57
     },
     {
       "id": "c69b7f568ec0869a24b5",
@@ -4664,7 +4544,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.041Z",
+      "updated_at": "2026-12-05T00:50:34.553Z",
       "quality_score": 1
     },
     {
@@ -4688,7 +4568,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.472Z",
+      "updated_at": "2026-12-05T00:50:33.546Z",
       "quality_score": 0.98
     },
     {
@@ -4712,7 +4592,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.015Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.74
     },
     {
@@ -4736,7 +4616,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:54.000Z",
       "quality_score": 0.61
     },
     {
@@ -4760,7 +4640,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.473Z",
+      "updated_at": "2026-12-05T00:50:33.547Z",
       "quality_score": 0.98
     },
     {
@@ -4784,7 +4664,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.041Z",
+      "updated_at": "2026-12-05T00:50:34.553Z",
       "quality_score": 1
     },
     {
@@ -4808,7 +4688,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.473Z",
+      "updated_at": "2026-12-05T00:50:33.547Z",
       "quality_score": 0.98
     },
     {
@@ -4832,7 +4712,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.015Z",
+      "updated_at": "2026-12-05T00:50:19.261Z",
       "quality_score": 0.78
     },
     {
@@ -4856,7 +4736,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:30.753Z",
+      "updated_at": "2026-12-05T00:50:39.163Z",
       "quality_score": 0.81
     },
     {
@@ -4880,7 +4760,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:39.434Z",
+      "updated_at": "2026-12-05T00:50:45.400Z",
       "quality_score": 0.81
     },
     {
@@ -4904,7 +4784,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.474Z",
+      "updated_at": "2026-12-05T00:50:33.548Z",
       "quality_score": 0.76
     },
     {
@@ -4928,7 +4808,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:54.000Z",
       "quality_score": 0.61
     },
     {
@@ -4952,7 +4832,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.475Z",
+      "updated_at": "2026-12-05T00:50:33.548Z",
       "quality_score": 0.95
     },
     {
@@ -4976,7 +4856,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.960Z",
+      "updated_at": "2026-12-05T00:50:22.476Z",
       "quality_score": 1
     },
     {
@@ -5000,7 +4880,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.476Z",
+      "updated_at": "2026-12-05T00:50:33.550Z",
       "quality_score": 0.98
     },
     {
@@ -5024,7 +4904,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.959Z",
+      "updated_at": "2026-12-05T00:50:22.475Z",
       "quality_score": 1
     },
     {
@@ -5048,7 +4928,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.041Z",
+      "updated_at": "2026-12-05T00:50:34.554Z",
       "quality_score": 1
     },
     {
@@ -5072,7 +4952,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.960Z",
+      "updated_at": "2026-12-05T00:50:22.476Z",
       "quality_score": 1
     },
     {
@@ -5096,7 +4976,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.95
     },
     {
@@ -5120,7 +5000,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.015Z",
+      "updated_at": "2026-12-05T00:50:19.262Z",
       "quality_score": 0.74
     },
     {
@@ -5144,7 +5024,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:54.213Z",
+      "updated_at": "2026-12-05T00:50:59.302Z",
       "quality_score": 0.71
     },
     {
@@ -5168,7 +5048,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:20.918Z",
+      "updated_at": "2026-12-05T00:50:28.415Z",
       "quality_score": 0.8
     },
     {
@@ -5192,7 +5072,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.475Z",
+      "updated_at": "2026-12-05T00:50:33.550Z",
       "quality_score": 0.76
     },
     {
@@ -5216,7 +5096,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:54.000Z",
       "quality_score": 0.61
     },
     {
@@ -5240,7 +5120,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.411Z",
+      "updated_at": "2026-12-05T00:50:26.790Z",
       "quality_score": 0.6
     },
     {
@@ -5264,7 +5144,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:30.754Z",
+      "updated_at": "2026-12-05T00:50:39.163Z",
       "quality_score": 0.81
     },
     {
@@ -5288,7 +5168,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.041Z",
+      "updated_at": "2026-12-05T00:50:34.554Z",
       "quality_score": 1
     },
     {
@@ -5312,7 +5192,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.041Z",
+      "updated_at": "2026-12-05T00:50:34.554Z",
       "quality_score": 1
     },
     {
@@ -5336,7 +5216,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.95
     },
     {
@@ -5360,7 +5240,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.477Z",
+      "updated_at": "2026-12-05T00:50:33.551Z",
       "quality_score": 0.98
     },
     {
@@ -5384,7 +5264,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.477Z",
+      "updated_at": "2026-12-05T00:50:33.552Z",
       "quality_score": 0.98
     },
     {
@@ -5408,7 +5288,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.476Z",
+      "updated_at": "2026-12-05T00:50:33.551Z",
       "quality_score": 0.76
     },
     {
@@ -5432,7 +5312,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.411Z",
+      "updated_at": "2026-12-05T00:50:26.790Z",
       "quality_score": 0.64
     },
     {
@@ -5456,7 +5336,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.771Z",
+      "updated_at": "2026-12-05T00:50:54.000Z",
       "quality_score": 0.61
     },
     {
@@ -5480,7 +5360,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.015Z",
+      "updated_at": "2026-12-05T00:50:19.262Z",
       "quality_score": 0.74
     },
     {
@@ -5504,7 +5384,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.478Z",
+      "updated_at": "2026-12-05T00:50:33.553Z",
       "quality_score": 0.98
     },
     {
@@ -5528,7 +5408,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.041Z",
+      "updated_at": "2026-12-05T00:50:34.554Z",
       "quality_score": 1
     },
     {
@@ -5552,7 +5432,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.478Z",
+      "updated_at": "2026-12-05T00:50:33.554Z",
       "quality_score": 0.98
     },
     {
@@ -5576,7 +5456,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.478Z",
+      "updated_at": "2026-12-05T00:50:33.553Z",
       "quality_score": 0.76
     },
     {
@@ -5600,7 +5480,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.479Z",
+      "updated_at": "2026-12-05T00:50:33.555Z",
       "quality_score": 0.98
     },
     {
@@ -5624,7 +5504,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.77
     },
     {
@@ -5648,7 +5528,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:30.754Z",
+      "updated_at": "2026-12-05T00:50:39.163Z",
       "quality_score": 0.81
     },
     {
@@ -5672,7 +5552,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.041Z",
+      "updated_at": "2026-12-05T00:50:34.555Z",
       "quality_score": 1
     },
     {
@@ -5696,7 +5576,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.77
     },
     {
@@ -5720,7 +5600,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.87
     },
     {
@@ -5744,7 +5624,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.042Z",
+      "updated_at": "2026-12-05T00:50:34.555Z",
       "quality_score": 1
     },
     {
@@ -5768,7 +5648,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.042Z",
+      "updated_at": "2026-12-05T00:50:34.555Z",
       "quality_score": 1
     },
     {
@@ -5792,7 +5672,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.042Z",
+      "updated_at": "2026-12-05T00:50:34.555Z",
       "quality_score": 1
     },
     {
@@ -5816,7 +5696,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:52.429Z",
+      "updated_at": "2026-12-05T00:50:57.695Z",
       "quality_score": 0.71
     },
     {
@@ -5840,7 +5720,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.594Z",
+      "updated_at": "2026-12-05T00:50:43.575Z",
       "quality_score": 0.78
     },
     {
@@ -5864,7 +5744,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.259Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.74
     },
     {
@@ -5888,7 +5768,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.772Z",
+      "updated_at": "2026-12-05T00:50:54.001Z",
       "quality_score": 0.61
     },
     {
@@ -5912,7 +5792,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.042Z",
+      "updated_at": "2026-12-05T00:50:34.555Z",
       "quality_score": 1
     },
     {
@@ -5936,7 +5816,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.95
     },
     {
@@ -5960,7 +5840,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:52.429Z",
+      "updated_at": "2026-12-05T00:50:57.695Z",
       "quality_score": 0.71
     },
     {
@@ -5984,7 +5864,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.259Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.74
     },
     {
@@ -6008,7 +5888,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.772Z",
+      "updated_at": "2026-12-05T00:50:54.001Z",
       "quality_score": 0.61
     },
     {
@@ -6032,7 +5912,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.042Z",
+      "updated_at": "2026-12-05T00:50:34.556Z",
       "quality_score": 1
     },
     {
@@ -6056,7 +5936,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.042Z",
+      "updated_at": "2026-12-05T00:50:34.556Z",
       "quality_score": 1
     },
     {
@@ -6080,7 +5960,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.042Z",
+      "updated_at": "2026-12-05T00:50:34.556Z",
       "quality_score": 1
     },
     {
@@ -6104,7 +5984,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:29.305Z",
+      "updated_at": "2026-12-05T00:50:37.682Z",
       "quality_score": 0.61
     },
     {
@@ -6128,7 +6008,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.259Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.6
     },
     {
@@ -6152,7 +6032,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.042Z",
+      "updated_at": "2026-12-05T00:50:34.556Z",
       "quality_score": 1
     },
     {
@@ -6200,7 +6080,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.042Z",
+      "updated_at": "2026-12-05T00:50:34.556Z",
       "quality_score": 1
     },
     {
@@ -6224,7 +6104,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.043Z",
+      "updated_at": "2026-12-05T00:50:34.557Z",
       "quality_score": 1
     },
     {
@@ -6248,7 +6128,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.95
     },
     {
@@ -6272,7 +6152,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.95
     },
     {
@@ -6300,6 +6180,30 @@
       "quality_score": 1
     },
     {
+      "id": "fcfed44f257f920f3740",
+      "title": "夜の本気ダンス OKIBARI",
+      "start_date": "2027-01-15",
+      "end_date": "",
+      "open_time": "18:30",
+      "start_time": "19:00",
+      "end_time": "",
+      "all_day": false,
+      "venue": "札幌近松",
+      "venue_address": "",
+      "summary": "",
+      "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2025/11/yorudan.jpg",
+      "detail_url": "https://wess.jp/yorudan_ex/",
+      "source_id": "wess-jp-concert-schedule",
+      "source_name": "WESS",
+      "source_url": "https://wess.jp/concert-schedule/",
+      "source_category": "WESS",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-05T00:50:22.048Z",
+      "quality_score": 0.74
+    },
+    {
       "id": "5b5ab5c6343d59881601",
       "title": "Little Glee Monster Live Tour 2026-2027 \"BREATH\"",
       "start_date": "2027-01-15",
@@ -6320,7 +6224,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.772Z",
+      "updated_at": "2026-12-05T00:50:54.001Z",
       "quality_score": 0.61
     },
     {
@@ -6368,7 +6272,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.043Z",
+      "updated_at": "2026-12-05T00:50:34.557Z",
       "quality_score": 1
     },
     {
@@ -6392,7 +6296,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:52.429Z",
+      "updated_at": "2026-12-05T00:50:57.695Z",
       "quality_score": 0.71
     },
     {
@@ -6416,7 +6320,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.259Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.74
     },
     {
@@ -6440,7 +6344,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:17.570Z",
+      "updated_at": "2026-12-05T00:50:23.971Z",
       "quality_score": 0.89
     },
     {
@@ -6464,7 +6368,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.57
     },
     {
@@ -6488,7 +6392,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.043Z",
+      "updated_at": "2026-12-05T00:50:34.557Z",
       "quality_score": 1
     },
     {
@@ -6512,7 +6416,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.043Z",
+      "updated_at": "2026-12-05T00:50:34.557Z",
       "quality_score": 1
     },
     {
@@ -6536,7 +6440,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.596Z",
+      "updated_at": "2026-12-05T00:50:43.578Z",
       "quality_score": 0.78
     },
     {
@@ -6560,7 +6464,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:17.579Z",
+      "updated_at": "2026-12-05T00:50:23.818Z",
       "quality_score": 0.89
     },
     {
@@ -6584,7 +6488,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.479Z",
+      "updated_at": "2026-12-05T00:50:33.555Z",
       "quality_score": 0.8
     },
     {
@@ -6608,7 +6512,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.772Z",
+      "updated_at": "2026-12-05T00:50:54.001Z",
       "quality_score": 0.61
     },
     {
@@ -6632,7 +6536,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:29.305Z",
+      "updated_at": "2026-12-05T00:50:37.683Z",
       "quality_score": 0.57
     },
     {
@@ -6656,7 +6560,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:46.775Z",
+      "updated_at": "2026-12-05T00:50:53.531Z",
       "quality_score": 0.81
     },
     {
@@ -6680,7 +6584,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:47.375Z",
+      "updated_at": "2026-12-05T00:50:52.332Z",
       "quality_score": 0.81
     },
     {
@@ -6704,7 +6608,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.95
     },
     {
@@ -6728,7 +6632,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.043Z",
+      "updated_at": "2026-12-05T00:50:34.558Z",
       "quality_score": 1
     },
     {
@@ -6752,7 +6656,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.259Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.74
     },
     {
@@ -6776,7 +6680,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.602Z",
+      "updated_at": "2026-12-05T00:50:43.582Z",
       "quality_score": 0.78
     },
     {
@@ -6800,7 +6704,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.259Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.78
     },
     {
@@ -6824,7 +6728,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.043Z",
+      "updated_at": "2026-12-05T00:50:34.558Z",
       "quality_score": 1
     },
     {
@@ -6848,7 +6752,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:37.821Z",
+      "updated_at": "2026-12-05T00:50:45.692Z",
       "quality_score": 0.61
     },
     {
@@ -6872,7 +6776,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:29.306Z",
+      "updated_at": "2026-12-05T00:50:37.683Z",
       "quality_score": 0.61
     },
     {
@@ -6896,7 +6800,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.95
     },
     {
@@ -6920,7 +6824,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.043Z",
+      "updated_at": "2026-12-05T00:50:34.558Z",
       "quality_score": 1
     },
     {
@@ -6944,7 +6848,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.044Z",
+      "updated_at": "2026-12-05T00:50:34.558Z",
       "quality_score": 1
     },
     {
@@ -6968,7 +6872,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.259Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.74
     },
     {
@@ -6992,7 +6896,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.605Z",
+      "updated_at": "2026-12-05T00:50:43.585Z",
       "quality_score": 0.78
     },
     {
@@ -7016,7 +6920,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.259Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.74
     },
     {
@@ -7040,7 +6944,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.044Z",
+      "updated_at": "2026-12-05T00:50:34.558Z",
       "quality_score": 1
     },
     {
@@ -7064,7 +6968,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.044Z",
+      "updated_at": "2026-12-05T00:50:34.558Z",
       "quality_score": 1
     },
     {
@@ -7088,7 +6992,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.044Z",
+      "updated_at": "2026-12-05T00:50:34.559Z",
       "quality_score": 1
     },
     {
@@ -7112,7 +7016,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:52.429Z",
+      "updated_at": "2026-12-05T00:50:57.695Z",
       "quality_score": 0.71
     },
     {
@@ -7136,7 +7040,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.260Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.74
     },
     {
@@ -7160,7 +7064,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.044Z",
+      "updated_at": "2026-12-05T00:50:34.559Z",
       "quality_score": 1
     },
     {
@@ -7184,7 +7088,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.044Z",
+      "updated_at": "2026-12-05T00:50:34.559Z",
       "quality_score": 1
     },
     {
@@ -7208,7 +7112,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.95
     },
     {
@@ -7232,7 +7136,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.044Z",
+      "updated_at": "2026-12-05T00:50:34.559Z",
       "quality_score": 1
     },
     {
@@ -7256,7 +7160,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.608Z",
+      "updated_at": "2026-12-05T00:50:43.588Z",
       "quality_score": 0.78
     },
     {
@@ -7280,7 +7184,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.95
     },
     {
@@ -7304,7 +7208,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.260Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.74
     },
     {
@@ -7328,8 +7232,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.260Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "4e55aab5affcb7d0b4a1",
+      "title": "新築そっくりさん 住まいの大リフォーム博inアクセスサッポロ",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-31",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "アクセスサッポロ",
+      "venue_address": "札幌市白石区流通センター4丁目3-55",
+      "summary": "新築そっくりさん 住まいの大リフォーム博inアクセスサッポロ",
+      "flyer_image_url": "",
+      "detail_url": "https://www.axes.or.jp/event_calendar/event_detail.php?input[event_id]=453",
+      "source_id": "www-axes-or-jp",
+      "source_name": "アクセスサッポロ",
+      "source_url": "https://www.axes.or.jp/",
+      "source_category": "展示会場（会場公式）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-05T00:50:28.416Z",
+      "quality_score": 0.84
     },
     {
       "id": "ba43fecc8b0933b350bd",
@@ -7352,7 +7280,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.044Z",
+      "updated_at": "2026-12-05T00:50:34.560Z",
       "quality_score": 1
     },
     {
@@ -7376,7 +7304,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.480Z",
+      "updated_at": "2026-12-05T00:50:33.556Z",
       "quality_score": 1
     },
     {
@@ -7400,7 +7328,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.044Z",
+      "updated_at": "2026-12-05T00:50:34.559Z",
       "quality_score": 1
     },
     {
@@ -7424,7 +7352,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.921Z",
       "quality_score": 0.95
     },
     {
@@ -7448,7 +7376,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.610Z",
+      "updated_at": "2026-12-05T00:50:43.591Z",
       "quality_score": 0.78
     },
     {
@@ -7472,7 +7400,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:13.260Z",
+      "updated_at": "2026-12-05T00:50:22.048Z",
       "quality_score": 0.74
     },
     {
@@ -7496,7 +7424,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.772Z",
+      "updated_at": "2026-12-05T00:50:54.002Z",
       "quality_score": 0.61
     },
     {
@@ -7520,7 +7448,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.922Z",
       "quality_score": 0.77
     },
     {
@@ -7544,7 +7472,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.613Z",
+      "updated_at": "2026-12-05T00:50:43.594Z",
       "quality_score": 0.78
     },
     {
@@ -7568,7 +7496,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.481Z",
+      "updated_at": "2026-12-05T00:50:33.556Z",
       "quality_score": 0.95
     },
     {
@@ -7592,7 +7520,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.615Z",
+      "updated_at": "2026-12-05T00:50:43.597Z",
       "quality_score": 0.78
     },
     {
@@ -7616,7 +7544,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.045Z",
+      "updated_at": "2026-12-05T00:50:34.560Z",
       "quality_score": 1
     },
     {
@@ -7640,7 +7568,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
     },
     {
@@ -7664,7 +7592,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.617Z",
+      "updated_at": "2026-12-05T00:50:43.600Z",
       "quality_score": 0.78
     },
     {
@@ -7688,7 +7616,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.045Z",
+      "updated_at": "2026-12-05T00:50:34.560Z",
       "quality_score": 1
     },
     {
@@ -7712,7 +7640,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.78
     },
     {
@@ -7736,7 +7664,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.772Z",
+      "updated_at": "2026-12-05T00:50:54.002Z",
       "quality_score": 0.61
     },
     {
@@ -7760,7 +7688,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
     },
     {
@@ -7784,7 +7712,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.045Z",
+      "updated_at": "2026-12-05T00:50:34.560Z",
       "quality_score": 1
     },
     {
@@ -7808,7 +7736,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.620Z",
+      "updated_at": "2026-12-05T00:50:43.603Z",
       "quality_score": 0.78
     },
     {
@@ -7832,7 +7760,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
     },
     {
@@ -7856,7 +7784,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
     },
     {
@@ -7880,7 +7808,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:54.214Z",
+      "updated_at": "2026-12-05T00:50:59.303Z",
       "quality_score": 0.71
     },
     {
@@ -7904,7 +7832,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:47.575Z",
+      "updated_at": "2026-12-05T00:50:53.331Z",
       "quality_score": 0.81
     },
     {
@@ -7928,7 +7856,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:48.269Z",
+      "updated_at": "2026-12-05T00:50:55.820Z",
       "quality_score": 0.61
     },
     {
@@ -7952,7 +7880,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:48.287Z",
+      "updated_at": "2026-12-05T00:50:55.839Z",
       "quality_score": 0.61
     },
     {
@@ -7976,7 +7904,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
     },
     {
@@ -8000,7 +7928,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.045Z",
+      "updated_at": "2026-12-05T00:50:34.560Z",
       "quality_score": 1
     },
     {
@@ -8024,7 +7952,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.045Z",
+      "updated_at": "2026-12-05T00:50:34.561Z",
       "quality_score": 1
     },
     {
@@ -8048,7 +7976,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.772Z",
+      "updated_at": "2026-12-05T00:50:54.002Z",
       "quality_score": 0.61
     },
     {
@@ -8072,7 +8000,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.624Z",
+      "updated_at": "2026-12-05T00:50:43.606Z",
       "quality_score": 0.78
     },
     {
@@ -8096,7 +8024,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
     },
     {
@@ -8120,7 +8048,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.045Z",
+      "updated_at": "2026-12-05T00:50:34.561Z",
       "quality_score": 1
     },
     {
@@ -8144,7 +8072,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
     },
     {
@@ -8168,7 +8096,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:52.429Z",
+      "updated_at": "2026-12-05T00:50:57.695Z",
       "quality_score": 0.71
     },
     {
@@ -8192,7 +8120,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.045Z",
+      "updated_at": "2026-12-05T00:50:34.561Z",
       "quality_score": 1
     },
     {
@@ -8216,7 +8144,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.045Z",
+      "updated_at": "2026-12-05T00:50:34.561Z",
       "quality_score": 1
     },
     {
@@ -8240,8 +8168,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "78fd51c3aa9a4d95ae9f",
+      "title": "Maki Tour 2027「二盃口」",
+      "start_date": "2027-02-21",
+      "end_date": "",
+      "open_time": "17:15",
+      "start_time": "18:00",
+      "end_time": "",
+      "all_day": false,
+      "venue": "札幌近松",
+      "venue_address": "北海道札幌市中央区南4条⻄14丁目1-32",
+      "summary": "Mount Alive[株式会社マウントアライブ]オフィシャルサイト｜イベント情報詳細 アーティスト名：Maki｜日程：2027年2月21日公演｜イベント名：Maki Tour 2027「二盃口」｜会場名：札幌近松：北海道札幌市中央区南4条⻄14丁目1-32 札幌パームビル ｜チケット発売：2026年12月5日｜お問い合わせ TEL：011-623-5555",
+      "flyer_image_url": "http://mountalive.com/data/schedule_img/xxl/20260904104028_0.jpg",
+      "detail_url": "https://www.mountalive.com/schedule/more.php?no=4160",
+      "source_id": "www-mountalive-com-schedule",
+      "source_name": "Mount Alive",
+      "source_url": "https://www.mountalive.com/schedule/",
+      "source_category": "Mount Alive",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-05T00:50:22.468Z",
+      "quality_score": 1
     },
     {
       "id": "5a3be70f7b7e7c16d127",
@@ -8264,7 +8216,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.772Z",
+      "updated_at": "2026-12-05T00:50:54.002Z",
       "quality_score": 0.61
     },
     {
@@ -8288,7 +8240,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.046Z",
+      "updated_at": "2026-12-05T00:50:34.561Z",
       "quality_score": 1
     },
     {
@@ -8312,7 +8264,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.046Z",
+      "updated_at": "2026-12-05T00:50:34.561Z",
       "quality_score": 1
     },
     {
@@ -8336,7 +8288,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
     },
     {
@@ -8360,7 +8312,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
     },
     {
@@ -8384,7 +8336,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.675Z",
+      "updated_at": "2026-12-05T00:50:24.853Z",
       "quality_score": 0.74
     },
     {
@@ -8408,7 +8360,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.046Z",
+      "updated_at": "2026-12-05T00:50:34.562Z",
       "quality_score": 1
     },
     {
@@ -8432,7 +8384,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.676Z",
+      "updated_at": "2026-12-05T00:50:24.854Z",
       "quality_score": 0.74
     },
     {
@@ -8456,7 +8408,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.676Z",
+      "updated_at": "2026-12-05T00:50:24.854Z",
       "quality_score": 0.74
     },
     {
@@ -8480,7 +8432,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.482Z",
+      "updated_at": "2026-12-05T00:50:33.557Z",
       "quality_score": 0.98
     },
     {
@@ -8504,7 +8456,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.954Z",
+      "updated_at": "2026-12-05T00:50:22.468Z",
       "quality_score": 1
     },
     {
@@ -8528,7 +8480,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.676Z",
+      "updated_at": "2026-12-05T00:50:24.854Z",
       "quality_score": 0.74
     },
     {
@@ -8552,7 +8504,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.676Z",
+      "updated_at": "2026-12-05T00:50:24.854Z",
       "quality_score": 0.74
     },
     {
@@ -8576,7 +8528,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.046Z",
+      "updated_at": "2026-12-05T00:50:34.562Z",
       "quality_score": 1
     },
     {
@@ -8600,7 +8552,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.676Z",
+      "updated_at": "2026-12-05T00:50:24.854Z",
       "quality_score": 0.74
     },
     {
@@ -8624,7 +8576,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:11.954Z",
+      "updated_at": "2026-12-05T00:50:22.468Z",
       "quality_score": 1
     },
     {
@@ -8648,7 +8600,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.046Z",
+      "updated_at": "2026-12-05T00:50:34.562Z",
       "quality_score": 1
     },
     {
@@ -8672,7 +8624,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.629Z",
+      "updated_at": "2026-12-05T00:50:43.615Z",
       "quality_score": 0.78
     },
     {
@@ -8696,7 +8648,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:16.676Z",
+      "updated_at": "2026-12-05T00:50:24.854Z",
       "quality_score": 0.74
     },
     {
@@ -8720,7 +8672,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.482Z",
+      "updated_at": "2026-12-05T00:50:33.558Z",
       "quality_score": 0.95
     },
     {
@@ -8744,7 +8696,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:52.255Z",
+      "updated_at": "2026-12-05T00:50:58.270Z",
       "quality_score": 0.57
     },
     {
@@ -8768,7 +8720,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.75
     },
     {
@@ -8792,7 +8744,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:27.640Z",
+      "updated_at": "2026-12-05T00:50:35.922Z",
       "quality_score": 0.77
     },
     {
@@ -8816,7 +8768,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -8840,7 +8792,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -8864,7 +8816,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -8888,7 +8840,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.046Z",
+      "updated_at": "2026-12-05T00:50:34.562Z",
       "quality_score": 1
     },
     {
@@ -8912,7 +8864,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -8926,7 +8878,7 @@
       "all_day": false,
       "venue": "SPiCE",
       "venue_address": "",
-      "summary": "詳細は、後日ご案内致します",
+      "summary": "WEB受付のみ",
       "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2026/09/sadie.jpg",
       "detail_url": "https://wess.jp/sadie/",
       "source_id": "wess-jp-concert-schedule",
@@ -8936,7 +8888,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -8960,7 +8912,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.046Z",
+      "updated_at": "2026-12-05T00:50:34.562Z",
       "quality_score": 1
     },
     {
@@ -8984,7 +8936,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.75
     },
     {
@@ -8998,7 +8950,7 @@
       "all_day": false,
       "venue": "SPiCE",
       "venue_address": "",
-      "summary": "詳細は、後日ご案内致します",
+      "summary": "WEB受付のみ",
       "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2026/09/sadie.jpg",
       "detail_url": "https://wess.jp/sadie2/",
       "source_id": "wess-jp-concert-schedule",
@@ -9008,7 +8960,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9032,7 +8984,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9056,7 +9008,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9080,7 +9032,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.75
     },
     {
@@ -9104,7 +9056,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.046Z",
+      "updated_at": "2026-12-05T00:50:34.563Z",
       "quality_score": 1
     },
     {
@@ -9128,7 +9080,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.046Z",
+      "updated_at": "2026-12-05T00:50:34.563Z",
       "quality_score": 1
     },
     {
@@ -9152,7 +9104,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:48.158Z",
+      "updated_at": "2026-12-05T00:50:53.131Z",
       "quality_score": 0.81
     },
     {
@@ -9176,7 +9128,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9200,7 +9152,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.046Z",
+      "updated_at": "2026-12-05T00:50:34.563Z",
       "quality_score": 1
     },
     {
@@ -9224,7 +9176,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.483Z",
+      "updated_at": "2026-12-05T00:50:33.559Z",
       "quality_score": 0.98
     },
     {
@@ -9248,7 +9200,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9272,7 +9224,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9296,7 +9248,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9320,7 +9272,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9344,7 +9296,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.634Z",
+      "updated_at": "2026-12-05T00:50:43.618Z",
       "quality_score": 0.78
     },
     {
@@ -9368,7 +9320,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.773Z",
+      "updated_at": "2026-12-05T00:50:54.002Z",
       "quality_score": 0.61
     },
     {
@@ -9392,7 +9344,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:52.262Z",
+      "updated_at": "2026-12-05T00:50:58.279Z",
       "quality_score": 0.57
     },
     {
@@ -9416,7 +9368,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9440,7 +9392,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.047Z",
+      "updated_at": "2026-12-05T00:50:34.563Z",
       "quality_score": 1
     },
     {
@@ -9464,7 +9416,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9488,7 +9440,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9512,7 +9464,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.637Z",
+      "updated_at": "2026-12-05T00:50:43.622Z",
       "quality_score": 0.78
     },
     {
@@ -9536,7 +9488,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9560,7 +9512,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9584,7 +9536,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9632,7 +9584,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.644Z",
+      "updated_at": "2026-12-05T00:50:43.627Z",
       "quality_score": 0.78
     },
     {
@@ -9656,7 +9608,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9680,7 +9632,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.750Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.56
     },
     {
@@ -9704,7 +9656,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.047Z",
+      "updated_at": "2026-12-05T00:50:34.563Z",
       "quality_score": 1
     },
     {
@@ -9728,7 +9680,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.751Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9752,7 +9704,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.047Z",
+      "updated_at": "2026-12-05T00:50:34.563Z",
       "quality_score": 1
     },
     {
@@ -9776,7 +9728,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.751Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.56
     },
     {
@@ -9800,7 +9752,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.047Z",
+      "updated_at": "2026-12-05T00:50:34.564Z",
       "quality_score": 1
     },
     {
@@ -9824,7 +9776,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:19.751Z",
+      "updated_at": "2026-12-05T00:50:28.280Z",
       "quality_score": 0.74
     },
     {
@@ -9848,7 +9800,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.773Z",
+      "updated_at": "2026-12-05T00:50:54.002Z",
       "quality_score": 0.61
     },
     {
@@ -9872,7 +9824,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.047Z",
+      "updated_at": "2026-12-05T00:50:34.564Z",
       "quality_score": 1
     },
     {
@@ -9896,7 +9848,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.648Z",
+      "updated_at": "2026-12-05T00:50:43.630Z",
       "quality_score": 0.78
     },
     {
@@ -9920,7 +9872,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.651Z",
+      "updated_at": "2026-12-05T00:50:43.633Z",
       "quality_score": 0.78
     },
     {
@@ -9944,7 +9896,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.071Z",
+      "updated_at": "2026-12-05T00:50:31.592Z",
       "quality_score": 0.78
     },
     {
@@ -9968,7 +9920,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.071Z",
+      "updated_at": "2026-12-05T00:50:31.592Z",
       "quality_score": 0.78
     },
     {
@@ -9992,7 +9944,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.071Z",
+      "updated_at": "2026-12-05T00:50:31.592Z",
       "quality_score": 0.74
     },
     {
@@ -10016,7 +9968,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:46.773Z",
+      "updated_at": "2026-12-05T00:50:54.002Z",
       "quality_score": 0.61
     },
     {
@@ -10040,7 +9992,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.047Z",
+      "updated_at": "2026-12-05T00:50:34.564Z",
       "quality_score": 1
     },
     {
@@ -10064,7 +10016,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.75
     },
     {
@@ -10088,7 +10040,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.653Z",
+      "updated_at": "2026-12-05T00:50:43.636Z",
       "quality_score": 0.78
     },
     {
@@ -10112,7 +10064,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.071Z",
+      "updated_at": "2026-12-05T00:50:31.592Z",
       "quality_score": 0.74
     },
     {
@@ -10136,7 +10088,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:46.575Z",
+      "updated_at": "2026-12-05T00:50:52.532Z",
       "quality_score": 0.81
     },
     {
@@ -10160,7 +10112,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.047Z",
+      "updated_at": "2026-12-05T00:50:34.564Z",
       "quality_score": 1
     },
     {
@@ -10184,7 +10136,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.75
     },
     {
@@ -10208,7 +10160,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.656Z",
+      "updated_at": "2026-12-05T00:50:43.639Z",
       "quality_score": 0.78
     },
     {
@@ -10232,7 +10184,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.592Z",
       "quality_score": 0.74
     },
     {
@@ -10256,7 +10208,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.592Z",
       "quality_score": 0.74
     },
     {
@@ -10280,7 +10232,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.592Z",
       "quality_score": 0.74
     },
     {
@@ -10304,7 +10256,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.592Z",
       "quality_score": 0.74
     },
     {
@@ -10328,7 +10280,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.592Z",
       "quality_score": 0.74
     },
     {
@@ -10352,7 +10304,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10376,7 +10328,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10400,7 +10352,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.659Z",
+      "updated_at": "2026-12-05T00:50:43.642Z",
       "quality_score": 0.78
     },
     {
@@ -10424,7 +10376,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10448,7 +10400,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.75
     },
     {
@@ -10472,8 +10424,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.78
+    },
+    {
+      "id": "788418bea7690b0f0276",
+      "title": "THE COLTS TOUR 2027“THE COLTS BACK IN JAIL”",
+      "start_date": "2027-04-16",
+      "end_date": "",
+      "open_time": "18:30",
+      "start_time": "19:00",
+      "end_time": "",
+      "all_day": false,
+      "venue": "cube garden",
+      "venue_address": "",
+      "summary": "詳細は、後日ご案内致します",
+      "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2026/12/thecolts.jpg",
+      "detail_url": "https://wess.jp/thecolts/",
+      "source_id": "wess-jp-concert-schedule",
+      "source_name": "WESS",
+      "source_url": "https://wess.jp/concert-schedule/",
+      "source_category": "WESS",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-05T00:50:31.593Z",
+      "quality_score": 0.74
     },
     {
       "id": "29c6f4af7e95fb7468ec",
@@ -10496,7 +10472,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10520,7 +10496,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:37.822Z",
+      "updated_at": "2026-12-05T00:50:45.693Z",
       "quality_score": 0.61
     },
     {
@@ -10544,7 +10520,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10568,7 +10544,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10592,7 +10568,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10616,7 +10592,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.047Z",
+      "updated_at": "2026-12-05T00:50:34.564Z",
       "quality_score": 1
     },
     {
@@ -10640,7 +10616,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.75
     },
     {
@@ -10664,7 +10640,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10688,7 +10664,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10712,7 +10688,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.661Z",
+      "updated_at": "2026-12-05T00:50:43.647Z",
       "quality_score": 0.78
     },
     {
@@ -10736,8 +10712,32 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:48.212Z",
+      "updated_at": "2026-12-05T00:50:53.680Z",
       "quality_score": 0.75
+    },
+    {
+      "id": "50df5ed841402b424319",
+      "title": "SHAKALABBITS TOUR 2027 \"GRAVITY=\"",
+      "start_date": "2027-04-25",
+      "end_date": "",
+      "open_time": "17:30",
+      "start_time": "18:00",
+      "end_time": "",
+      "all_day": false,
+      "venue": "cube garden",
+      "venue_address": "",
+      "summary": "",
+      "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2026/10/shakalabbits.jpg",
+      "detail_url": "https://wess.jp/shakalabbits/",
+      "source_id": "wess-jp-concert-schedule",
+      "source_name": "WESS",
+      "source_url": "https://wess.jp/concert-schedule/",
+      "source_category": "WESS",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-05T00:50:31.593Z",
+      "quality_score": 0.74
     },
     {
       "id": "282e3d7daaae4ea345e3",
@@ -10760,42 +10760,18 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
-      "id": "0b33ba396c19cfc8412a",
-      "title": "SHAKALABBITS TOUR 2027 \"GRAVITY=\"",
-      "start_date": "2027-04-25",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "cube garden",
-      "venue_address": "",
-      "summary": "",
-      "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2025/02/shakalabbits-1.jpg",
-      "detail_url": "https://wess.jp/shakalabbits/",
-      "source_id": "wess-jp-concert-schedule",
-      "source_name": "WESS",
-      "source_url": "https://wess.jp/concert-schedule/",
-      "source_category": "WESS",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
-      "quality_score": 0.56
-    },
-    {
-      "id": "2ae9588ddbe079db9bfc",
+      "id": "fbc0a4933596085b553a",
       "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
       "start_date": "2027-04-27",
       "end_date": "",
-      "open_time": "",
-      "start_time": "",
+      "open_time": "18:00",
+      "start_time": "18:30",
       "end_time": "",
-      "all_day": true,
+      "all_day": false,
       "venue": "PENNY LANE24",
       "venue_address": "",
       "summary": "詳細は、後日ご案内致します",
@@ -10808,8 +10784,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
-      "quality_score": 0.56
+      "updated_at": "2026-12-05T00:50:31.593Z",
+      "quality_score": 0.74
+    },
+    {
+      "id": "93eb3a1abf8079bb91db",
+      "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
+      "start_date": "2027-04-28",
+      "end_date": "",
+      "open_time": "18:00",
+      "start_time": "18:30",
+      "end_time": "",
+      "all_day": false,
+      "venue": "PENNY LANE24",
+      "venue_address": "",
+      "summary": "詳細は、後日ご案内致します",
+      "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2026/11/mucc.jpg",
+      "detail_url": "https://wess.jp/mucc2/",
+      "source_id": "wess-jp-concert-schedule",
+      "source_name": "WESS",
+      "source_url": "https://wess.jp/concert-schedule/",
+      "source_category": "WESS",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-05T00:50:31.593Z",
+      "quality_score": 0.74
     },
     {
       "id": "c5479521e64b8d90a91d",
@@ -10832,32 +10832,8 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
-    },
-    {
-      "id": "d8e0b7a96979fac82a9e",
-      "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
-      "start_date": "2027-04-28",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "PENNY LANE24",
-      "venue_address": "",
-      "summary": "詳細は、後日ご案内致します",
-      "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2026/11/mucc.jpg",
-      "detail_url": "https://wess.jp/mucc2/",
-      "source_id": "wess-jp-concert-schedule",
-      "source_name": "WESS",
-      "source_url": "https://wess.jp/concert-schedule/",
-      "source_category": "WESS",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
-      "quality_score": 0.56
     },
     {
       "id": "51e9bab061bc9288019b",
@@ -10880,7 +10856,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10904,7 +10880,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:23.072Z",
+      "updated_at": "2026-12-05T00:50:31.593Z",
       "quality_score": 0.74
     },
     {
@@ -10928,7 +10904,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.664Z",
+      "updated_at": "2026-12-05T00:50:43.650Z",
       "quality_score": 0.78
     },
     {
@@ -10952,7 +10928,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.154Z",
+      "updated_at": "2026-12-05T00:50:33.565Z",
       "quality_score": 0.74
     },
     {
@@ -10976,7 +10952,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.670Z",
+      "updated_at": "2026-12-05T00:50:43.653Z",
       "quality_score": 0.78
     },
     {
@@ -11000,7 +10976,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.154Z",
+      "updated_at": "2026-12-05T00:50:33.565Z",
       "quality_score": 0.74
     },
     {
@@ -11024,7 +11000,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.154Z",
+      "updated_at": "2026-12-05T00:50:33.565Z",
       "quality_score": 0.74
     },
     {
@@ -11048,7 +11024,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.684Z",
+      "updated_at": "2026-12-05T00:50:43.657Z",
       "quality_score": 0.78
     },
     {
@@ -11072,7 +11048,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.565Z",
       "quality_score": 0.78
     },
     {
@@ -11096,7 +11072,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.565Z",
       "quality_score": 0.78
     },
     {
@@ -11120,7 +11096,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.565Z",
       "quality_score": 0.74
     },
     {
@@ -11144,7 +11120,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.565Z",
       "quality_score": 0.74
     },
     {
@@ -11168,7 +11144,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.565Z",
       "quality_score": 0.74
     },
     {
@@ -11192,7 +11168,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.690Z",
+      "updated_at": "2026-12-05T00:50:43.660Z",
       "quality_score": 0.78
     },
     {
@@ -11216,7 +11192,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.565Z",
       "quality_score": 0.74
     },
     {
@@ -11240,7 +11216,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.565Z",
       "quality_score": 0.74
     },
     {
@@ -11264,7 +11240,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.566Z",
       "quality_score": 0.74
     },
     {
@@ -11288,7 +11264,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:46.979Z",
+      "updated_at": "2026-12-05T00:50:52.731Z",
       "quality_score": 0.81
     },
     {
@@ -11312,7 +11288,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.693Z",
+      "updated_at": "2026-12-05T00:50:43.663Z",
       "quality_score": 0.78
     },
     {
@@ -11336,7 +11312,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.566Z",
       "quality_score": 0.74
     },
     {
@@ -11360,7 +11336,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.566Z",
       "quality_score": 0.74
     },
     {
@@ -11384,7 +11360,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.566Z",
       "quality_score": 0.74
     },
     {
@@ -11408,7 +11384,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.566Z",
       "quality_score": 0.74
     },
     {
@@ -11432,7 +11408,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:25.155Z",
+      "updated_at": "2026-12-05T00:50:33.566Z",
       "quality_score": 0.74
     },
     {
@@ -11456,7 +11432,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.780Z",
+      "updated_at": "2026-12-05T00:50:36.127Z",
       "quality_score": 0.74
     },
     {
@@ -11480,7 +11456,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.780Z",
+      "updated_at": "2026-12-05T00:50:36.127Z",
       "quality_score": 0.74
     },
     {
@@ -11504,7 +11480,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.780Z",
+      "updated_at": "2026-12-05T00:50:36.127Z",
       "quality_score": 0.74
     },
     {
@@ -11528,7 +11504,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.780Z",
+      "updated_at": "2026-12-05T00:50:36.127Z",
       "quality_score": 0.74
     },
     {
@@ -11552,7 +11528,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:34.309Z",
+      "updated_at": "2026-12-05T00:50:43.828Z",
       "quality_score": 0.61
     },
     {
@@ -11576,7 +11552,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.780Z",
+      "updated_at": "2026-12-05T00:50:36.127Z",
       "quality_score": 0.74
     },
     {
@@ -11600,11 +11576,11 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.780Z",
+      "updated_at": "2026-12-05T00:50:36.127Z",
       "quality_score": 0.74
     },
     {
-      "id": "2dd86ece70f12e68bd96",
+      "id": "db8d75661442cf9266f2",
       "title": "なとり Zepp TOUR 2027",
       "start_date": "2027-06-25",
       "end_date": "",
@@ -11614,21 +11590,21 @@
       "all_day": false,
       "venue": "Zepp Sapporo",
       "venue_address": "",
-      "summary": "スケジュール詳細 – 札幌 | Zeppホールネットワーク SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS TOP Zepp Sapporo SCHEDULE なとり Zepp TOUR 2027 SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS --> SCHEDULE （Not include private/corporate even…",
-      "flyer_image_url": "https://www.zepp.co.jp/~pj-zepp/wordpress/wp-content/uploads/2021/08/12200920/ogp_shiro.png",
-      "detail_url": "https://www.zepp.co.jp/hall/sapporo/schedule/single/?rid=164085",
-      "source_id": "www-zepp-co-jp-hall-sapporo-schedule",
-      "source_name": "Zepp Sapporo",
-      "source_url": "https://www.zepp.co.jp/hall/sapporo/schedule/",
-      "source_category": "大型ライブ会場（会場公式）",
+      "summary": "",
+      "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2026/01/natori-1.jpg",
+      "detail_url": "https://wess.jp/natori_zepp/",
+      "source_id": "wess-jp-concert-schedule",
+      "source_name": "WESS",
+      "source_url": "https://wess.jp/concert-schedule/",
+      "source_category": "WESS",
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.697Z",
-      "quality_score": 0.78
+      "updated_at": "2026-12-05T00:50:36.127Z",
+      "quality_score": 0.74
     },
     {
-      "id": "d881268f7af64808bd35",
+      "id": "1134af59e02987ccded8",
       "title": "なとり Zepp TOUR 2027",
       "start_date": "2027-06-26",
       "end_date": "",
@@ -11638,18 +11614,18 @@
       "all_day": false,
       "venue": "Zepp Sapporo",
       "venue_address": "",
-      "summary": "スケジュール詳細 – 札幌 | Zeppホールネットワーク SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS TOP Zepp Sapporo SCHEDULE なとり Zepp TOUR 2027 SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS --> SCHEDULE （Not include private/corporate even…",
-      "flyer_image_url": "https://www.zepp.co.jp/~pj-zepp/wordpress/wp-content/uploads/2021/08/12200920/ogp_shiro.png",
-      "detail_url": "https://www.zepp.co.jp/hall/sapporo/schedule/single/?rid=164086",
-      "source_id": "www-zepp-co-jp-hall-sapporo-schedule",
-      "source_name": "Zepp Sapporo",
-      "source_url": "https://www.zepp.co.jp/hall/sapporo/schedule/",
-      "source_category": "大型ライブ会場（会場公式）",
+      "summary": "",
+      "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2026/01/natori-1.jpg",
+      "detail_url": "https://wess.jp/natori_zepp2/",
+      "source_id": "wess-jp-concert-schedule",
+      "source_name": "WESS",
+      "source_url": "https://wess.jp/concert-schedule/",
+      "source_category": "WESS",
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.700Z",
-      "quality_score": 0.78
+      "updated_at": "2026-12-05T00:50:36.127Z",
+      "quality_score": 0.74
     },
     {
       "id": "4754d999842b42487bff",
@@ -11672,7 +11648,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:26.781Z",
+      "updated_at": "2026-12-05T00:50:36.127Z",
       "quality_score": 0.74
     },
     {
@@ -11696,7 +11672,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:28.239Z",
+      "updated_at": "2026-12-05T00:50:37.736Z",
       "quality_score": 0.78
     },
     {
@@ -11720,7 +11696,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:28.240Z",
+      "updated_at": "2026-12-05T00:50:37.736Z",
       "quality_score": 0.74
     },
     {
@@ -11744,7 +11720,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:54.214Z",
+      "updated_at": "2026-12-05T00:50:59.304Z",
       "quality_score": 0.71
     },
     {
@@ -11768,7 +11744,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:28.240Z",
+      "updated_at": "2026-12-05T00:50:37.736Z",
       "quality_score": 0.74
     },
     {
@@ -11792,7 +11768,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:54.214Z",
+      "updated_at": "2026-12-05T00:50:59.304Z",
       "quality_score": 0.71
     },
     {
@@ -11816,7 +11792,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.705Z",
+      "updated_at": "2026-12-05T00:50:43.669Z",
       "quality_score": 0.78
     },
     {
@@ -11840,7 +11816,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:28.240Z",
+      "updated_at": "2026-12-05T00:50:37.736Z",
       "quality_score": 0.74
     },
     {
@@ -11864,7 +11840,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:28.240Z",
+      "updated_at": "2026-12-05T00:50:37.736Z",
       "quality_score": 0.74
     },
     {
@@ -11888,7 +11864,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.707Z",
+      "updated_at": "2026-12-05T00:50:43.672Z",
       "quality_score": 0.78
     },
     {
@@ -11912,12 +11888,12 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:37.835Z",
+      "updated_at": "2026-12-05T00:50:45.710Z",
       "quality_score": 0.76
     },
     {
-      "id": "8c48e85c00ef77d8ade5",
-      "title": "back number fanclub tour 2027「one room party vol.8",
+      "id": "817ed335d751b7b129b1",
+      "title": "back number fanclub tour 2027 \"one room party vol.8\"",
       "start_date": "2027-09-10",
       "end_date": "",
       "open_time": "18:00",
@@ -11926,7 +11902,7 @@
       "all_day": false,
       "venue": "Zepp Sapporo",
       "venue_address": "",
-      "summary": "スケジュール詳細 – 札幌 | Zeppホールネットワーク SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS TOP Zepp Sapporo SCHEDULE back number fanclub tour 2027「one room party vol.8 SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS --> SCHEDULE （No…",
+      "summary": "スケジュール詳細 – 札幌 | Zeppホールネットワーク SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS TOP Zepp Sapporo SCHEDULE back number fanclub tour 2027 \"one room party vol.8\" SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS --> SCHEDULE （…",
       "flyer_image_url": "https://www.zepp.co.jp/~pj-zepp/wordpress/wp-content/uploads/2021/08/12200920/ogp_shiro.png",
       "detail_url": "https://www.zepp.co.jp/hall/sapporo/schedule/single/?rid=164791",
       "source_id": "www-zepp-co-jp-hall-sapporo-schedule",
@@ -11936,12 +11912,12 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.710Z",
+      "updated_at": "2026-12-05T00:50:43.675Z",
       "quality_score": 0.78
     },
     {
-      "id": "e7940531faf7a0ac92b3",
-      "title": "back number fanclub tour 2027「one room party vol.8",
+      "id": "8271e9e43a9de24f6425",
+      "title": "back number fanclub tour 2027 \"one room party vol.8\"",
       "start_date": "2027-09-11",
       "end_date": "",
       "open_time": "17:00",
@@ -11950,7 +11926,7 @@
       "all_day": false,
       "venue": "Zepp Sapporo",
       "venue_address": "",
-      "summary": "スケジュール詳細 – 札幌 | Zeppホールネットワーク SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS TOP Zepp Sapporo SCHEDULE back number fanclub tour 2027「one room party vol.8 SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS --> SCHEDULE （No…",
+      "summary": "スケジュール詳細 – 札幌 | Zeppホールネットワーク SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS TOP Zepp Sapporo SCHEDULE back number fanclub tour 2027 \"one room party vol.8\" SCHEDULE FLOOR GUIDE HALL GOODS FAQ ACCESS JOBS --> SCHEDULE （…",
       "flyer_image_url": "https://www.zepp.co.jp/~pj-zepp/wordpress/wp-content/uploads/2021/08/12200920/ogp_shiro.png",
       "detail_url": "https://www.zepp.co.jp/hall/sapporo/schedule/single/?rid=161511",
       "source_id": "www-zepp-co-jp-hall-sapporo-schedule",
@@ -11960,7 +11936,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:32.715Z",
+      "updated_at": "2026-12-05T00:50:43.679Z",
       "quality_score": 0.78
     },
     {
@@ -11984,7 +11960,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:31.155Z",
+      "updated_at": "2026-12-05T00:50:40.673Z",
       "quality_score": 0.56
     },
     {
@@ -12008,7 +11984,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:31.155Z",
+      "updated_at": "2026-12-05T00:50:40.673Z",
       "quality_score": 0.78
     },
     {
@@ -12032,7 +12008,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:31.155Z",
+      "updated_at": "2026-12-05T00:50:40.673Z",
       "quality_score": 0.78
     },
     {
@@ -12056,7 +12032,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:29.965Z",
+      "updated_at": "2026-12-05T00:50:38.081Z",
       "quality_score": 0.61
     },
     {
@@ -12080,7 +12056,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-03T19:27:10.597Z",
+      "updated_at": "2026-12-05T00:50:18.044Z",
       "quality_score": 0.74
     },
     {
@@ -12104,7 +12080,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:33.139Z",
+      "updated_at": "2026-12-05T00:50:42.940Z",
       "quality_score": 0.78
     },
     {
@@ -12128,7 +12104,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-03T19:27:33.139Z",
+      "updated_at": "2026-12-05T00:50:42.940Z",
       "quality_score": 0.78
     }
   ]
