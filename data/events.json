@@ -1,400 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T01:45:57.784Z",
+  "generated_at": "2026-12-29T23:26:21.624Z",
   "timezone": "Asia/Tokyo",
   "mode": "delta",
   "source_total": 47,
   "source_crawled": 47,
-  "crawl_error_sources": 1,
-  "event_total": 479,
+  "crawl_error_sources": 2,
+  "event_total": 524,
   "event_today": 0,
   "quality_threshold": 0.56,
   "quality_threshold_heuristic": 0.58,
   "events": [
-    {
-      "id": "31cc4c3c05d9267dcc51",
-      "title": "トミカ・プラレールフェスティバル in SAPPORO",
-      "start_date": "2026-12-27",
-      "end_date": "2026-01-11",
-      "open_time": "",
-      "start_time": "10:00",
-      "end_time": "17:00",
-      "all_day": true,
-      "venue": "サッポロファクトリールーム/アトリウム",
-      "venue_address": "札幌市中央区北2条東4丁目",
-      "summary": "2026年12月27日(日)～1月11日(月) ※12月31日（木）、1月1日（金・祝）はお休み / サッポロファクトリールーム/アトリウム",
-      "flyer_image_url": "https://sapporofactory.jp/theme/sf/files/event/ID00000660-20261021_151305-img.jpg",
-      "detail_url": "https://sapporofactory.jp/event/detail/660",
-      "source_id": "sapporofactory-jp-event",
-      "source_name": "サッポロファクトリー（イベント）",
-      "source_url": "https://sapporofactory.jp/event/",
-      "source_category": "商業施設（一次）",
-      "source_priority": "A",
-      "source_priority_score": 3,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:19.284Z",
-      "quality_score": 0.81
-    },
-    {
-      "id": "2da3917c50181b921306",
-      "title": "第37回 ブリランテ コンサート",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "10:05",
-      "start_time": "10:15",
-      "end_time": "18:40",
-      "all_day": false,
-      "venue": "札幌コンサートホール Kitara 小ホール",
-      "venue_address": "札幌市中央区中島公園1番15号",
-      "summary": "小ホール 2026年12月27日(日曜日) 10:05開場 10:15開演 18:40終演予定",
-      "flyer_image_url": "https://www.kitara-sapporo.or.jp/og-image.jpg",
-      "detail_url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7446",
-      "source_id": "www-kitara-sapporo-or-jp-event",
-      "source_name": "札幌コンサートホール Kitara",
-      "source_url": "https://www.kitara-sapporo.or.jp/event/",
-      "source_category": "コンサートホール（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-26T22:45:36.974Z",
-      "quality_score": 1
-    },
-    {
-      "id": "63d6610bd67861f69419",
-      "title": "出演：限りなく白く / タイトル未定 / BYBBiT / iluxion / ICECREAM SCREAM / NooNico / #MOUWAY / W… Pure White Special",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "11:10",
-      "start_time": "11:35",
-      "end_time": "",
-      "all_day": false,
-      "venue": "PENNY LANE24",
-      "venue_address": "",
-      "summary": "2026年12月27日【日】 Pure White Special 出演：限りなく白く / タイトル未定 / BYBBiT / iluxion / ICECREAM SCREAM / NooNico / #MOUWAY / WONDER*WHITE 開場 / 開演 11:10 / 11:35 チケット発売 前方チケット ¥3,000：前方指定席 一般チケット ¥1,000：スタンディング L-code/P-code / イープラス /…",
-      "flyer_image_url": "https://www.pl24.jp/img/schedule/26/1227.jpg",
-      "detail_url": "https://www.pl24.jp/schedule.html",
-      "source_id": "www-pl24-jp-schedule-html",
-      "source_name": "PENNY LANE24",
-      "source_url": "https://www.pl24.jp/schedule.html",
-      "source_category": "ライブハウス（会場公式）",
-      "source_priority": "B",
-      "source_priority_score": 2,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:53.642Z",
-      "quality_score": 0.71
-    },
-    {
-      "id": "f9b7aadf2e92bac74017",
-      "title": "札響の第9（13時公演）",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "12:20",
-      "start_time": "13:00",
-      "end_time": "15:00",
-      "all_day": false,
-      "venue": "札幌コンサートホール Kitara 大ホール",
-      "venue_address": "札幌市中央区中島公園1番15号",
-      "summary": "大ホール 2026年12月27日(日曜日) 12:20開場 13:00開演 15:00終演予定",
-      "flyer_image_url": "https://www.kitara-sapporo.or.jp/og-image.jpg",
-      "detail_url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7511",
-      "source_id": "www-kitara-sapporo-or-jp-event",
-      "source_name": "札幌コンサートホール Kitara",
-      "source_url": "https://www.kitara-sapporo.or.jp/event/",
-      "source_category": "コンサートホール（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-26T22:45:36.974Z",
-      "quality_score": 1
-    },
-    {
-      "id": "84574e87644d5982f09d",
-      "title": "「MUSIC LAMP Vol.16」(土)開催！ – SAPPORO CITY JAZZ",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "15:15",
-      "start_time": "16:00",
-      "end_time": "",
-      "all_day": false,
-      "venue": "札幌教育文化会館大ホール",
-      "venue_address": "〒005-0864 北海道札幌市南区芸術の森2丁目75 札幌芸術の森事業課内",
-      "summary": "「MUSIC LAMP Vol.16」2/13(土)開催！ – SAPPORO CITY JAZZ JP / EN NEWS LIVE & EVENT 2026 MAIN CONTENTS PARK JAZZ LIVE PARK JAZZ LIVE CONTEST NORTH JAM SESSION THEATER JAZZ LIVE ABOUT PHOTO / MOVIE JAZZ SAVERS SPONSOR Sapporo Ci…",
-      "flyer_image_url": "https://sapporocityjazz.jp/wp/wp-content/themes/scj2026/assets/images/ogp.png",
-      "detail_url": "https://sapporocityjazz.jp/2026/12/27/4100/",
-      "source_id": "sapporocityjazz-jp",
-      "source_name": "SAPPORO CITY JAZZ",
-      "source_url": "https://sapporocityjazz.jp/",
-      "source_category": "音楽フェス（一次）",
-      "source_priority": "A",
-      "source_priority_score": 3,
-      "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:46.653Z",
-      "quality_score": 0.99
-    },
-    {
-      "id": "caf71b56a3fe948a8e7e",
-      "title": "札幌医科大学連合吹奏楽団第22回定期演奏会",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "15:30",
-      "start_time": "16:00",
-      "end_time": "",
-      "all_day": false,
-      "venue": "札幌市教育文化会館 小ホール",
-      "venue_address": "",
-      "summary": "2026年12月27日（日） 【開場】15:30 【開演】16:00",
-      "flyer_image_url": "https://www.kyobun.org/upimg/e20261110130405_2.jpg",
-      "detail_url": "https://www.kyobun.org/event_schedule.html?id=12176&k=lst&ym=202612",
-      "source_id": "www-kyobun-org-event-schedule-html",
-      "source_name": "札幌市教育文化会館",
-      "source_url": "https://www.kyobun.org/event_schedule.html",
-      "source_category": "公共ホール（会場公式）",
-      "source_priority": "A",
-      "source_priority_score": 3,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-26T22:45:36.681Z",
-      "quality_score": 0.95
-    },
-    {
-      "id": "48450a60e0414f049fa1",
-      "title": "&TEAM 2026-2027 &TEAM CONCERT TOUR 'Mark on You'",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "16:00",
-      "start_time": "17:00",
-      "end_time": "",
-      "all_day": false,
-      "venue": "札幌文化芸術劇場 hitaru",
-      "venue_address": "",
-      "summary": "※3歳以上要チケット。3歳未満は入場不可。 ※公演内容、開場・開演時間、出演者等は急遽変更になる場合がございます。あらかじめご了承ください。 ※その際、チケットの払戻しはできかねますのであらかじめご了承ください。",
-      "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2026/09/andteam.jpg",
-      "detail_url": "https://wess.jp/andteam/",
-      "source_id": "wess-jp-concert-schedule",
-      "source_name": "WESS",
-      "source_url": "https://wess.jp/concert-schedule/",
-      "source_category": "WESS",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-26T22:45:21.360Z",
-      "quality_score": 0.78
-    },
-    {
-      "id": "304f3725621a2bdf4ae0",
-      "title": "展望台ナイトヨガ",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "18:30",
-      "end_time": "18:45",
-      "all_day": false,
-      "venue": "大和ハウス プレミストドーム",
-      "venue_address": "〒062-0045 札幌市豊平区羊ケ丘1番地",
-      "summary": "大和ハウス プレミストドーム 2026/12/27(日) のイベント情報、館内施設の営業予定をご紹介します。",
-      "flyer_image_url": "https://www.sapporo-dome.co.jp/ogp.jpg",
-      "detail_url": "https://www.sapporo-dome.co.jp/schedule/detail/?date=20261227",
-      "source_id": "www-sapporo-dome-co-jp-dome",
-      "source_name": "大和ハウス プレミストドーム",
-      "source_url": "https://www.sapporo-dome.co.jp/dome/",
-      "source_category": "大規模会場（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "heuristic",
-      "updated_at": "2026-12-26T22:45:27.888Z",
-      "quality_score": 0.99
-    },
-    {
-      "id": "cd3d4fc80d83579496e9",
-      "title": "イベントリスト",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "18:30",
-      "end_time": "18:45",
-      "all_day": false,
-      "venue": "大和ハウス プレミストドーム",
-      "venue_address": "〒062-0045 札幌市豊平区羊ケ丘1番地",
-      "summary": "Jリーグ「北海道コンサドーレ札幌」のホームスタジアム、大和ハウス プレミストドームのウェブサイトです。イベント情報やアクセス情報、座席配置図のほか、札幌の街並みを一望できる展望台、ドームの裏側を探検する「ドームツアー」などの情報をご案内しています。",
-      "flyer_image_url": "https://www.sapporo-dome.co.jp/ogp.jpg",
-      "detail_url": "https://www.sapporo-dome.co.jp/eventlist/",
-      "source_id": "www-sapporo-dome-co-jp-dome",
-      "source_name": "大和ハウス プレミストドーム",
-      "source_url": "https://www.sapporo-dome.co.jp/dome/",
-      "source_category": "大規模会場（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "heuristic",
-      "updated_at": "2026-12-26T22:45:25.321Z",
-      "quality_score": 0.67
-    },
-    {
-      "id": "4a767eaedb82a660ec22",
-      "title": "カレンダー",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "18:30",
-      "end_time": "18:45",
-      "all_day": false,
-      "venue": "大和ハウス プレミストドーム",
-      "venue_address": "〒062-0045 札幌市豊平区羊ケ丘1番地",
-      "summary": "北海道コンサドーレ札幌の試合スケジュールのほか、コンサートやインベントの開催日程、トレーニングルームなど館内施設の営業日程をご紹介します。",
-      "flyer_image_url": "https://www.sapporo-dome.co.jp/ogp.jpg",
-      "detail_url": "https://www.sapporo-dome.co.jp/schedule/",
-      "source_id": "www-sapporo-dome-co-jp-dome",
-      "source_name": "大和ハウス プレミストドーム",
-      "source_url": "https://www.sapporo-dome.co.jp/dome/",
-      "source_category": "大規模会場（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "heuristic",
-      "updated_at": "2026-12-26T22:45:25.318Z",
-      "quality_score": 0.67
-    },
-    {
-      "id": "daa1d10151f8d92d1196",
-      "title": "北海道二期会 熊本地震チャリティーコンサート",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "18:30",
-      "start_time": "19:00",
-      "end_time": "",
-      "all_day": false,
-      "venue": "SCARTSコート",
-      "venue_address": "",
-      "summary": "2026年12月27日（日） 開演 19:00（18:30開場）",
-      "flyer_image_url": "https://www.sapporo-community-plaza.jp/img/plaza_ogp_ss.png",
-      "detail_url": "https://www.sapporo-community-plaza.jp/event.php?num=5582",
-      "source_id": "www-sapporo-community-plaza-jp-event-php",
-      "source_name": "札幌市民交流プラザ",
-      "source_url": "https://www.sapporo-community-plaza.jp/event.php",
-      "source_category": "文化複合施設（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-26T22:45:34.615Z",
-      "quality_score": 0.98
-    },
-    {
-      "id": "320e30f66620a72c783a",
-      "title": "今年もご来館、ご利用いただきありがとうございました。",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "豊平公園緑のセンター",
-      "venue_address": "札幌市豊平区豊平5条13丁目",
-      "summary": "豊平公園公式ホームページにお越しいただきありがとうございます。 今年も一年ご来館、ご利用いただき誠にありがとうございました。 来年も何卒よろしくお願い申し上げます。 豊平公園緑のセンターは、明 [&hellip;]...",
-      "flyer_image_url": "https://www.sapporo-park.or.jp/toyohira/control-panel/wp-content/uploads/2026/12/PC242479-300x225.jpg",
-      "detail_url": "https://www.sapporo-park.or.jp/toyohira/2026/12/27/%e4%bb%8a%e5%b9%b4%e3%82%82%e3%81%94%e6%9d%a5%e9%a4%a8%e3%80%81%e3%81%94%e5%88%a9%e7%94%a8%e3%81%84%e3%81%9f%e3%81%a0%e3%81%8d%e3%81%82%e3%82%8a%e3%81%8c%e3%81%a8%e3%81%86%e3%81%94%e3%81%96%e3%81%84-2/",
-      "source_id": "odori-park-jp",
-      "source_name": "大通公園",
-      "source_url": "https://odori-park.jp/",
-      "source_category": "地域公式（公園運営）",
-      "source_priority": "A",
-      "source_priority_score": 3,
-      "extraction_method": "heuristic",
-      "updated_at": "2026-12-27T22:04:44.141Z",
-      "quality_score": 0.81
-    },
-    {
-      "id": "6b87864801060a089b66",
-      "title": "年末年始の駐車場閉鎖について",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "豊平公園 中島公園 西岡公園 西岡中央公園 農試公園 発寒西陵公園 平岡公園 平岡樹芸センター",
-      "venue_address": "札幌市清田区平岡公園１番地１号",
-      "summary": "平岡公園で冬期開放している第４駐車場につきまして、年末年始の閉鎖をご案内いたします。 令和8年12月29日（火曜日）から令和9年1月3日（日曜日）まで 令和9年1月4日（月曜日）から通常どおり開放いたします。 開放時間は [&hellip;]...",
-      "flyer_image_url": "https://hiraoka-park.jp/control-panel/wp-content/uploads/2023/12/85cb5c8b0ba727555f5b19eb4c6b63e1-150x150.jpg",
-      "detail_url": "https://hiraoka-park.jp/2026/12/27/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e9%a7%90%e8%bb%8a%e5%a0%b4%e9%96%89%e9%8e%96%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
-      "source_id": "odori-park-jp",
-      "source_name": "大通公園",
-      "source_url": "https://odori-park.jp/",
-      "source_category": "地域公式（公園運営）",
-      "source_priority": "A",
-      "source_priority_score": 3,
-      "extraction_method": "heuristic",
-      "updated_at": "2026-12-27T22:04:44.120Z",
-      "quality_score": 0.81
-    },
-    {
-      "id": "fbb84cc94d24b9129105",
-      "title": "ふゆのまちまちワークショップ＆マルシェ",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "SCARTSモールB",
-      "venue_address": "",
-      "summary": "2026年12月27日（日） 10:00 ～ 15:00",
-      "flyer_image_url": "https://www.sapporo-community-plaza.jp/img/plaza_ogp_ss.png",
-      "detail_url": "https://www.sapporo-community-plaza.jp/event.php?num=5677",
-      "source_id": "www-sapporo-community-plaza-jp-event-php",
-      "source_name": "札幌市民交流プラザ",
-      "source_url": "https://www.sapporo-community-plaza.jp/event.php",
-      "source_category": "文化複合施設（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-26T22:45:34.614Z",
-      "quality_score": 0.76
-    },
-    {
-      "id": "3e84ba0234f04222c97f",
-      "title": "【ランニングコース】スピード練習",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "つどーむ",
-      "venue_address": "札幌市東区栄町885番地1",
-      "summary": "【ランニングコース】スピード練習（中学生以下 9:00～11:00、高校生以上 11:00～13:00）",
-      "flyer_image_url": "",
-      "detail_url": "https://www.sapporo-sport.jp/tsudome/calendar/?ty=2026&tm=12#d27",
-      "source_id": "www-sapporo-sport-jp-tsudome-calendar",
-      "source_name": "つどーむ（札幌市スポーツ協会）",
-      "source_url": "https://www.sapporo-sport.jp/tsudome/calendar/",
-      "source_category": "市スポーツ施設（会場公式）",
-      "source_priority": "S",
-      "source_priority_score": 4,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.467Z",
-      "quality_score": 0.64
-    },
-    {
-      "id": "fd2dfb0c4bc31792fa3b",
-      "title": "きかんしゃトーマス ファミリーミュージカル「ソドー島の１ばんはだれだ」",
-      "start_date": "2026-12-27",
-      "end_date": "",
-      "open_time": "",
-      "start_time": "",
-      "end_time": "",
-      "all_day": true,
-      "venue": "カナモトホール",
-      "venue_address": "札幌市中央区北1条西1丁目",
-      "summary": "1回目 10:45 2回目 13:15 / 11:30 14:00 / 道新プレイガイド 0570-00-3871 https://doshin-playguide.jp/",
-      "flyer_image_url": "https://www.sapporo-shiminhall.org/files/seminar/2192/2026.12.27_%E3%81%8D%E3%81%8B%E3%82%93%E3%81%97%E3%82%83%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%EF%BC%88%E6%A0%AA%EF%BC%89%E9%81%93%E6%96%B0%E6%96%87%E5%8C%96%E4%BA%8B%E6%A5%AD%E7%A4%BE.pdf",
-      "detail_url": "https://www.sapporo-shiminhall.org/event/?ymd=2026/12/01#event2192-27",
-      "source_id": "www-sapporo-shiminhall-org",
-      "source_name": "カナモトホール（札幌市民ホール）",
-      "source_url": "https://www.sapporo-shiminhall.org/",
-      "source_category": "市民ホール（会場公式）",
-      "source_priority": "A",
-      "source_priority_score": 3,
-      "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.106Z",
-      "quality_score": 0.61
-    },
     {
       "id": "749cfcb0263e9a2efdcb",
       "title": "高中正義 SUPER TAKANAKA LIVE 2026-2027",
@@ -488,7 +104,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:53.643Z",
+      "updated_at": "2026-12-29T23:26:16.920Z",
       "quality_score": 0.71
     },
     {
@@ -536,7 +152,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:23.563Z",
+      "updated_at": "2026-12-29T23:26:00.467Z",
       "quality_score": 0.81
     },
     {
@@ -560,7 +176,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:24.047Z",
+      "updated_at": "2026-12-29T23:26:00.718Z",
       "quality_score": 0.81
     },
     {
@@ -608,7 +224,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:08.447Z",
+      "updated_at": "2026-12-29T23:25:51.062Z",
       "quality_score": 0.98
     },
     {
@@ -680,7 +296,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:19.285Z",
+      "updated_at": "2026-12-29T23:25:57.554Z",
       "quality_score": 0.81
     },
     {
@@ -704,7 +320,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.563Z",
+      "updated_at": "2026-12-29T23:25:48.122Z",
       "quality_score": 0.8
     },
     {
@@ -728,7 +344,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:19.286Z",
+      "updated_at": "2026-12-29T23:25:57.554Z",
       "quality_score": 0.81
     },
     {
@@ -776,7 +392,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.107Z",
+      "updated_at": "2026-12-29T23:26:03.416Z",
       "quality_score": 0.61
     },
     {
@@ -800,7 +416,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.647Z",
+      "updated_at": "2026-12-29T23:25:54.147Z",
       "quality_score": 1
     },
     {
@@ -824,7 +440,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.030Z",
+      "updated_at": "2026-12-29T23:25:53.024Z",
       "quality_score": 0.77
     },
     {
@@ -848,7 +464,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.467Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.6
     },
     {
@@ -872,7 +488,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.031Z",
+      "updated_at": "2026-12-29T23:25:53.025Z",
       "quality_score": 0.87
     },
     {
@@ -896,7 +512,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.467Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.6
     },
     {
@@ -920,7 +536,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:57.738Z",
+      "updated_at": "2026-12-29T23:26:21.595Z",
       "quality_score": 0.71
     },
     {
@@ -944,7 +560,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.467Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.64
     },
     {
@@ -968,7 +584,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.647Z",
+      "updated_at": "2026-12-29T23:25:54.148Z",
       "quality_score": 1
     },
     {
@@ -992,7 +608,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.648Z",
+      "updated_at": "2026-12-29T23:25:54.148Z",
       "quality_score": 1
     },
     {
@@ -1016,8 +632,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.647Z",
+      "updated_at": "2026-12-29T23:25:54.148Z",
       "quality_score": 1
+    },
+    {
+      "id": "142660b7af750576f484",
+      "title": "SIGRID×NNN×Transit pre.”ヒゲヒロ”",
+      "start_date": "2027-01-09",
+      "end_date": "",
+      "open_time": "15:00",
+      "start_time": "16:00",
+      "end_time": "",
+      "all_day": false,
+      "venue": "SPiCE",
+      "venue_address": "札幌市中央区南8条西4丁目422 オリエンタルホテルB1F",
+      "summary": "OPEN 15:00 START 16:00",
+      "flyer_image_url": "https://spice-sapporo.jp/wp/wp-content/uploads/2022/08/ogp.jpg",
+      "detail_url": "https://spice-sapporo.jp/event/10375/",
+      "source_id": "spice-sapporo-jp-schedule",
+      "source_name": "SPiCE",
+      "source_url": "https://spice-sapporo.jp/schedule/",
+      "source_category": "ライブハウス（会場公式）",
+      "source_priority": "B",
+      "source_priority_score": 2,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:26:21.596Z",
+      "quality_score": 0.71
     },
     {
       "id": "3f6af03d2843867225f5",
@@ -1040,7 +680,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:53.643Z",
+      "updated_at": "2026-12-29T23:26:16.920Z",
       "quality_score": 0.71
     },
     {
@@ -1064,7 +704,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:26.949Z",
+      "updated_at": "2026-12-29T23:26:08.802Z",
       "quality_score": 0.78
     },
     {
@@ -1088,7 +728,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.454Z",
+      "updated_at": "2026-12-29T23:25:40.689Z",
       "quality_score": 0.74
     },
     {
@@ -1112,7 +752,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:19.286Z",
+      "updated_at": "2026-12-29T23:25:57.554Z",
       "quality_score": 0.81
     },
     {
@@ -1136,7 +776,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.563Z",
+      "updated_at": "2026-12-29T23:25:48.122Z",
       "quality_score": 0.8
     },
     {
@@ -1184,7 +824,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.107Z",
+      "updated_at": "2026-12-29T23:26:03.416Z",
       "quality_score": 0.61
     },
     {
@@ -1208,7 +848,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.467Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.6
     },
     {
@@ -1232,7 +872,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.648Z",
+      "updated_at": "2026-12-29T23:25:54.149Z",
       "quality_score": 1
     },
     {
@@ -1256,7 +896,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.031Z",
+      "updated_at": "2026-12-29T23:25:53.025Z",
       "quality_score": 0.95
     },
     {
@@ -1304,7 +944,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:26.952Z",
+      "updated_at": "2026-12-29T23:26:08.805Z",
       "quality_score": 0.78
     },
     {
@@ -1328,7 +968,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:53.643Z",
+      "updated_at": "2026-12-29T23:26:16.920Z",
       "quality_score": 0.71
     },
     {
@@ -1352,7 +992,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:54.783Z",
+      "updated_at": "2026-12-29T23:26:17.982Z",
       "quality_score": 0.91
     },
     {
@@ -1376,7 +1016,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.454Z",
+      "updated_at": "2026-12-29T23:25:40.689Z",
       "quality_score": 0.74
     },
     {
@@ -1400,7 +1040,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.467Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.64
     },
     {
@@ -1424,7 +1064,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.107Z",
+      "updated_at": "2026-12-29T23:26:03.416Z",
       "quality_score": 0.61
     },
     {
@@ -1448,7 +1088,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.649Z",
+      "updated_at": "2026-12-29T23:25:54.149Z",
       "quality_score": 1
     },
     {
@@ -1472,7 +1112,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.648Z",
+      "updated_at": "2026-12-29T23:25:54.149Z",
       "quality_score": 1
     },
     {
@@ -1496,7 +1136,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.649Z",
+      "updated_at": "2026-12-29T23:25:54.149Z",
       "quality_score": 1
     },
     {
@@ -1520,7 +1160,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.031Z",
+      "updated_at": "2026-12-29T23:25:53.025Z",
       "quality_score": 0.77
     },
     {
@@ -1544,7 +1184,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:08.449Z",
+      "updated_at": "2026-12-29T23:25:51.063Z",
       "quality_score": 0.76
     },
     {
@@ -1568,7 +1208,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.468Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.64
     },
     {
@@ -1592,7 +1232,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:16.400Z",
+      "updated_at": "2026-12-29T23:25:56.151Z",
       "quality_score": 0.61
     },
     {
@@ -1616,7 +1256,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.107Z",
+      "updated_at": "2026-12-29T23:26:03.416Z",
       "quality_score": 0.61
     },
     {
@@ -1640,7 +1280,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.454Z",
+      "updated_at": "2026-12-29T23:25:40.689Z",
       "quality_score": 0.6
     },
     {
@@ -1664,7 +1304,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:52.798Z",
+      "updated_at": "2026-12-29T23:26:17.555Z",
       "quality_score": 0.57
     },
     {
@@ -1688,7 +1328,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.649Z",
+      "updated_at": "2026-12-29T23:25:54.149Z",
       "quality_score": 1
     },
     {
@@ -1712,7 +1352,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.468Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.75
     },
     {
@@ -1736,7 +1376,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.649Z",
+      "updated_at": "2026-12-29T23:25:54.149Z",
       "quality_score": 1
     },
     {
@@ -1760,7 +1400,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.107Z",
+      "updated_at": "2026-12-29T23:26:03.416Z",
       "quality_score": 0.61
     },
     {
@@ -1784,7 +1424,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.650Z",
+      "updated_at": "2026-12-29T23:25:54.150Z",
       "quality_score": 1
     },
     {
@@ -1808,7 +1448,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.468Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.64
     },
     {
@@ -1832,7 +1472,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.031Z",
+      "updated_at": "2026-12-29T23:25:53.025Z",
       "quality_score": 0.95
     },
     {
@@ -1856,7 +1496,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.032Z",
+      "updated_at": "2026-12-29T23:25:53.025Z",
       "quality_score": 0.95
     },
     {
@@ -1880,7 +1520,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.454Z",
+      "updated_at": "2026-12-29T23:25:40.689Z",
       "quality_score": 0.74
     },
     {
@@ -1904,7 +1544,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.108Z",
+      "updated_at": "2026-12-29T23:26:03.416Z",
       "quality_score": 0.61
     },
     {
@@ -1928,7 +1568,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.650Z",
+      "updated_at": "2026-12-29T23:25:54.150Z",
       "quality_score": 1
     },
     {
@@ -1952,7 +1592,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:54.783Z",
+      "updated_at": "2026-12-29T23:26:17.982Z",
       "quality_score": 0.91
     },
     {
@@ -1976,7 +1616,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:56.030Z",
+      "updated_at": "2026-12-29T23:25:42.453Z",
       "quality_score": 1
     },
     {
@@ -2000,7 +1640,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.455Z",
+      "updated_at": "2026-12-29T23:25:40.689Z",
       "quality_score": 0.74
     },
     {
@@ -2024,7 +1664,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:02.321Z",
+      "updated_at": "2026-12-29T23:25:45.073Z",
       "quality_score": 0.89
     },
     {
@@ -2048,7 +1688,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:19.286Z",
+      "updated_at": "2026-12-29T23:25:57.554Z",
       "quality_score": 0.81
     },
     {
@@ -2072,7 +1712,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.468Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.6
     },
     {
@@ -2096,7 +1736,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:41.224Z",
+      "updated_at": "2026-12-29T23:26:13.266Z",
       "quality_score": 0.57
     },
     {
@@ -2120,7 +1760,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.651Z",
+      "updated_at": "2026-12-29T23:25:54.150Z",
       "quality_score": 1
     },
     {
@@ -2144,7 +1784,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:54.783Z",
+      "updated_at": "2026-12-29T23:26:17.982Z",
       "quality_score": 0.71
     },
     {
@@ -2168,7 +1808,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.651Z",
+      "updated_at": "2026-12-29T23:25:54.151Z",
       "quality_score": 1
     },
     {
@@ -2192,7 +1832,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:26.956Z",
+      "updated_at": "2026-12-29T23:26:08.809Z",
       "quality_score": 0.78
     },
     {
@@ -2216,7 +1856,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:57.739Z",
+      "updated_at": "2026-12-29T23:26:21.596Z",
       "quality_score": 0.71
     },
     {
@@ -2240,7 +1880,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:02.702Z",
+      "updated_at": "2026-12-29T23:25:45.406Z",
       "quality_score": 0.89
     },
     {
@@ -2264,7 +1904,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:08.450Z",
+      "updated_at": "2026-12-29T23:25:51.063Z",
       "quality_score": 0.8
     },
     {
@@ -2288,7 +1928,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.108Z",
+      "updated_at": "2026-12-29T23:26:03.416Z",
       "quality_score": 0.61
     },
     {
@@ -2312,7 +1952,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.468Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.6
     },
     {
@@ -2336,7 +1976,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:16.400Z",
+      "updated_at": "2026-12-29T23:25:56.151Z",
       "quality_score": 0.57
     },
     {
@@ -2360,7 +2000,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:47.293Z",
+      "updated_at": "2026-12-29T23:26:13.886Z",
       "quality_score": 0.65
     },
     {
@@ -2384,7 +2024,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.032Z",
+      "updated_at": "2026-12-29T23:25:53.025Z",
       "quality_score": 0.77
     },
     {
@@ -2408,7 +2048,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:45.465Z",
+      "updated_at": "2026-12-29T23:26:12.604Z",
       "quality_score": 0.81
     },
     {
@@ -2432,7 +2072,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.468Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.6
     },
     {
@@ -2456,7 +2096,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:57.740Z",
+      "updated_at": "2026-12-29T23:26:21.597Z",
       "quality_score": 0.71
     },
     {
@@ -2468,7 +2108,7 @@
       "start_time": "",
       "end_time": "",
       "all_day": true,
-      "venue": "札幌文化芸術劇場 hitaru</span><span>会場公演</span></p> <a href=",
+      "venue": "札幌文化芸術劇場 hitaru",
       "venue_address": "",
       "summary": "北海道公演のチケット購入は道新プレイガイドで。クラシック・ロック・演歌などコンサートやライブ、野球・相撲・スケートなどのスポーツ、演劇・バレエ・ミュージカル･歌舞伎等の舞台やイベントなど、北海道で公演されるチケットをオンラインで販売しているショッピングサイトです。",
       "flyer_image_url": "",
@@ -2480,7 +2120,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:52.799Z",
+      "updated_at": "2026-12-29T23:26:17.556Z",
       "quality_score": 0.57
     },
     {
@@ -2504,7 +2144,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.032Z",
+      "updated_at": "2026-12-29T23:25:53.025Z",
       "quality_score": 0.95
     },
     {
@@ -2528,7 +2168,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.651Z",
+      "updated_at": "2026-12-29T23:25:54.151Z",
       "quality_score": 1
     },
     {
@@ -2552,7 +2192,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.455Z",
+      "updated_at": "2026-12-29T23:25:40.690Z",
       "quality_score": 0.74
     },
     {
@@ -2576,7 +2216,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:26.961Z",
+      "updated_at": "2026-12-29T23:26:08.813Z",
       "quality_score": 0.78
     },
     {
@@ -2600,7 +2240,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.455Z",
+      "updated_at": "2026-12-29T23:25:40.689Z",
       "quality_score": 0.78
     },
     {
@@ -2624,7 +2264,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.651Z",
+      "updated_at": "2026-12-29T23:25:54.151Z",
       "quality_score": 1
     },
     {
@@ -2648,7 +2288,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.563Z",
+      "updated_at": "2026-12-29T23:25:48.122Z",
       "quality_score": 0.8
     },
     {
@@ -2672,7 +2312,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:16.584Z",
+      "updated_at": "2026-12-29T23:25:56.211Z",
       "quality_score": 0.61
     },
     {
@@ -2696,7 +2336,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.421Z",
+      "updated_at": "2026-12-29T23:26:02.492Z",
       "quality_score": 0.61
     },
     {
@@ -2720,7 +2360,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:16.400Z",
+      "updated_at": "2026-12-29T23:25:56.152Z",
       "quality_score": 0.61
     },
     {
@@ -2744,7 +2384,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.468Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.6
     },
     {
@@ -2768,7 +2408,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.032Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -2792,7 +2432,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.652Z",
+      "updated_at": "2026-12-29T23:25:54.151Z",
       "quality_score": 1
     },
     {
@@ -2816,7 +2456,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.652Z",
+      "updated_at": "2026-12-29T23:25:54.151Z",
       "quality_score": 1
     },
     {
@@ -2840,7 +2480,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.455Z",
+      "updated_at": "2026-12-29T23:25:40.690Z",
       "quality_score": 0.74
     },
     {
@@ -2864,7 +2504,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:26.965Z",
+      "updated_at": "2026-12-29T23:26:08.816Z",
       "quality_score": 0.78
     },
     {
@@ -2888,7 +2528,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.455Z",
+      "updated_at": "2026-12-29T23:25:40.690Z",
       "quality_score": 0.74
     },
     {
@@ -2912,7 +2552,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:57.741Z",
+      "updated_at": "2026-12-29T23:26:21.597Z",
       "quality_score": 0.71
     },
     {
@@ -2936,7 +2576,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.468Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.64
     },
     {
@@ -2960,7 +2600,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.108Z",
+      "updated_at": "2026-12-29T23:26:03.416Z",
       "quality_score": 0.61
     },
     {
@@ -2984,7 +2624,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.468Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.75
     },
     {
@@ -3008,7 +2648,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.652Z",
+      "updated_at": "2026-12-29T23:25:54.152Z",
       "quality_score": 1
     },
     {
@@ -3032,7 +2672,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.652Z",
+      "updated_at": "2026-12-29T23:25:54.152Z",
       "quality_score": 1
     },
     {
@@ -3056,7 +2696,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:26.968Z",
+      "updated_at": "2026-12-29T23:26:08.819Z",
       "quality_score": 0.78
     },
     {
@@ -3080,7 +2720,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.653Z",
+      "updated_at": "2026-12-29T23:25:54.152Z",
       "quality_score": 1
     },
     {
@@ -3104,7 +2744,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:53.643Z",
+      "updated_at": "2026-12-29T23:26:16.920Z",
       "quality_score": 0.71
     },
     {
@@ -3128,7 +2768,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.455Z",
+      "updated_at": "2026-12-29T23:25:40.690Z",
       "quality_score": 0.74
     },
     {
@@ -3152,7 +2792,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.653Z",
+      "updated_at": "2026-12-29T23:25:54.152Z",
       "quality_score": 1
     },
     {
@@ -3176,7 +2816,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.653Z",
+      "updated_at": "2026-12-29T23:25:54.152Z",
       "quality_score": 1
     },
     {
@@ -3200,7 +2840,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.032Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -3224,7 +2864,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.653Z",
+      "updated_at": "2026-12-29T23:25:54.152Z",
       "quality_score": 1
     },
     {
@@ -3248,7 +2888,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:26.972Z",
+      "updated_at": "2026-12-29T23:26:08.822Z",
       "quality_score": 0.78
     },
     {
@@ -3272,7 +2912,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.032Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -3296,7 +2936,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.455Z",
+      "updated_at": "2026-12-29T23:25:40.690Z",
       "quality_score": 0.74
     },
     {
@@ -3320,7 +2960,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.455Z",
+      "updated_at": "2026-12-29T23:25:40.690Z",
       "quality_score": 0.74
     },
     {
@@ -3344,7 +2984,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.563Z",
+      "updated_at": "2026-12-29T23:25:48.122Z",
       "quality_score": 0.84
     },
     {
@@ -3368,7 +3008,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:02.468Z",
+      "updated_at": "2026-12-29T23:25:46.790Z",
       "quality_score": 0.64
     },
     {
@@ -3392,7 +3032,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.654Z",
+      "updated_at": "2026-12-29T23:25:54.153Z",
       "quality_score": 1
     },
     {
@@ -3416,7 +3056,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:08.451Z",
+      "updated_at": "2026-12-29T23:25:51.064Z",
       "quality_score": 1
     },
     {
@@ -3440,7 +3080,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.654Z",
+      "updated_at": "2026-12-29T23:25:54.153Z",
       "quality_score": 1
     },
     {
@@ -3464,7 +3104,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.032Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -3488,7 +3128,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.456Z",
+      "updated_at": "2026-12-29T23:25:40.690Z",
       "quality_score": 0.78
     },
     {
@@ -3512,7 +3152,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:57.456Z",
+      "updated_at": "2026-12-29T23:25:40.690Z",
       "quality_score": 0.74
     },
     {
@@ -3536,7 +3176,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.108Z",
+      "updated_at": "2026-12-29T23:26:03.416Z",
       "quality_score": 0.61
     },
     {
@@ -3560,7 +3200,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.775Z",
+      "updated_at": "2026-12-29T23:25:43.265Z",
       "quality_score": 0.74
     },
     {
@@ -3584,7 +3224,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.775Z",
+      "updated_at": "2026-12-29T23:25:43.265Z",
       "quality_score": 0.74
     },
     {
@@ -3632,7 +3272,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -3656,7 +3296,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.775Z",
+      "updated_at": "2026-12-29T23:25:43.265Z",
       "quality_score": 0.78
     },
     {
@@ -3680,7 +3320,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:08.452Z",
+      "updated_at": "2026-12-29T23:25:51.065Z",
       "quality_score": 0.95
     },
     {
@@ -3704,7 +3344,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -3728,7 +3368,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.775Z",
+      "updated_at": "2026-12-29T23:25:43.265Z",
       "quality_score": 0.78
     },
     {
@@ -3752,7 +3392,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.654Z",
+      "updated_at": "2026-12-29T23:25:54.153Z",
       "quality_score": 1
     },
     {
@@ -3776,7 +3416,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -3800,7 +3440,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -3824,7 +3464,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.775Z",
+      "updated_at": "2026-12-29T23:25:43.265Z",
       "quality_score": 0.78
     },
     {
@@ -3848,7 +3488,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -3872,7 +3512,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:26.989Z",
+      "updated_at": "2026-12-29T23:26:08.836Z",
       "quality_score": 0.78
     },
     {
@@ -3896,7 +3536,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.655Z",
+      "updated_at": "2026-12-29T23:25:54.153Z",
       "quality_score": 1
     },
     {
@@ -3920,7 +3560,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.775Z",
+      "updated_at": "2026-12-29T23:25:43.265Z",
       "quality_score": 0.78
     },
     {
@@ -3944,7 +3584,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.108Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
     },
     {
@@ -3968,7 +3608,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.87
     },
     {
@@ -3992,7 +3632,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.775Z",
+      "updated_at": "2026-12-29T23:25:43.265Z",
       "quality_score": 0.74
     },
     {
@@ -4016,7 +3656,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -4040,7 +3680,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.776Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -4064,7 +3704,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:26.993Z",
+      "updated_at": "2026-12-29T23:26:08.839Z",
       "quality_score": 0.78
     },
     {
@@ -4088,7 +3728,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.776Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -4112,7 +3752,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -4136,7 +3776,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.655Z",
+      "updated_at": "2026-12-29T23:25:54.153Z",
       "quality_score": 1
     },
     {
@@ -4160,7 +3800,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:26.996Z",
+      "updated_at": "2026-12-29T23:26:08.842Z",
       "quality_score": 0.78
     },
     {
@@ -4184,7 +3824,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.776Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -4208,7 +3848,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -4232,7 +3872,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:57.741Z",
+      "updated_at": "2026-12-29T23:26:21.598Z",
       "quality_score": 0.71
     },
     {
@@ -4256,7 +3896,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.776Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -4280,7 +3920,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:54.784Z",
+      "updated_at": "2026-12-29T23:26:17.983Z",
       "quality_score": 0.71
     },
     {
@@ -4304,7 +3944,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:46.262Z",
+      "updated_at": "2026-12-29T23:26:13.806Z",
       "quality_score": 0.81
     },
     {
@@ -4328,7 +3968,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:46.640Z",
+      "updated_at": "2026-12-29T23:26:15.602Z",
       "quality_score": 0.61
     },
     {
@@ -4352,7 +3992,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.109Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
     },
     {
@@ -4376,7 +4016,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:50.587Z",
+      "updated_at": "2026-12-29T23:26:16.266Z",
       "quality_score": 1
     },
     {
@@ -4400,7 +4040,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -4424,7 +4064,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.776Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -4448,7 +4088,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.655Z",
+      "updated_at": "2026-12-29T23:25:54.154Z",
       "quality_score": 1
     },
     {
@@ -4472,7 +4112,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.655Z",
+      "updated_at": "2026-12-29T23:25:54.154Z",
       "quality_score": 1
     },
     {
@@ -4496,7 +4136,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:19.286Z",
+      "updated_at": "2026-12-29T23:25:57.555Z",
       "quality_score": 0.81
     },
     {
@@ -4520,7 +4160,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.109Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
     },
     {
@@ -4544,7 +4184,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.656Z",
+      "updated_at": "2026-12-29T23:25:54.154Z",
       "quality_score": 1
     },
     {
@@ -4568,7 +4208,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.109Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
     },
     {
@@ -4592,7 +4232,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.000Z",
+      "updated_at": "2026-12-29T23:26:08.845Z",
       "quality_score": 0.78
     },
     {
@@ -4616,7 +4256,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.776Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.78
     },
     {
@@ -4640,7 +4280,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.656Z",
+      "updated_at": "2026-12-29T23:25:54.154Z",
       "quality_score": 1
     },
     {
@@ -4664,7 +4304,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.033Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -4688,7 +4328,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.776Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -4712,7 +4352,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.776Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -4736,7 +4376,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:53.644Z",
+      "updated_at": "2026-12-29T23:26:16.921Z",
       "quality_score": 0.71
     },
     {
@@ -4760,7 +4400,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.004Z",
+      "updated_at": "2026-12-29T23:26:08.848Z",
       "quality_score": 0.78
     },
     {
@@ -4784,7 +4424,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.656Z",
+      "updated_at": "2026-12-29T23:25:54.155Z",
       "quality_score": 1
     },
     {
@@ -4808,7 +4448,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.758Z",
       "quality_score": 0.74
     },
     {
@@ -4832,7 +4472,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.656Z",
+      "updated_at": "2026-12-29T23:25:54.154Z",
       "quality_score": 1
     },
     {
@@ -4856,7 +4496,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.007Z",
+      "updated_at": "2026-12-29T23:26:08.851Z",
       "quality_score": 0.78
     },
     {
@@ -4880,7 +4520,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:56.024Z",
+      "updated_at": "2026-12-29T23:25:42.447Z",
       "quality_score": 1
     },
     {
@@ -4904,7 +4544,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.109Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
     },
     {
@@ -4928,7 +4568,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.011Z",
+      "updated_at": "2026-12-29T23:26:08.854Z",
       "quality_score": 0.78
     },
     {
@@ -4952,7 +4592,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.758Z",
       "quality_score": 0.74
     },
     {
@@ -4976,7 +4616,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.657Z",
+      "updated_at": "2026-12-29T23:25:54.155Z",
       "quality_score": 1
     },
     {
@@ -5000,7 +4640,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.657Z",
+      "updated_at": "2026-12-29T23:25:54.155Z",
       "quality_score": 1
     },
     {
@@ -5024,7 +4664,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.777Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -5048,7 +4688,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.034Z",
+      "updated_at": "2026-12-29T23:25:53.026Z",
       "quality_score": 0.95
     },
     {
@@ -5072,7 +4712,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.777Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -5096,7 +4736,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.777Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -5120,7 +4760,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.034Z",
+      "updated_at": "2026-12-29T23:25:53.027Z",
       "quality_score": 0.95
     },
     {
@@ -5144,7 +4784,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.657Z",
+      "updated_at": "2026-12-29T23:25:54.155Z",
       "quality_score": 1
     },
     {
@@ -5168,7 +4808,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.034Z",
+      "updated_at": "2026-12-29T23:25:53.027Z",
       "quality_score": 0.95
     },
     {
@@ -5192,7 +4832,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.777Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -5216,7 +4856,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.777Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -5240,7 +4880,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:08.453Z",
+      "updated_at": "2026-12-29T23:25:51.065Z",
       "quality_score": 0.98
     },
     {
@@ -5264,7 +4904,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.758Z",
       "quality_score": 0.74
     },
     {
@@ -5288,7 +4928,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.034Z",
+      "updated_at": "2026-12-29T23:25:53.027Z",
       "quality_score": 0.95
     },
     {
@@ -5312,7 +4952,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:56.025Z",
+      "updated_at": "2026-12-29T23:25:42.450Z",
       "quality_score": 1
     },
     {
@@ -5336,7 +4976,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:56.031Z",
+      "updated_at": "2026-12-29T23:25:42.454Z",
       "quality_score": 1
     },
     {
@@ -5360,7 +5000,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:54.784Z",
+      "updated_at": "2026-12-29T23:26:17.983Z",
       "quality_score": 0.91
     },
     {
@@ -5384,7 +5024,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.777Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -5408,7 +5048,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.777Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -5432,7 +5072,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.657Z",
+      "updated_at": "2026-12-29T23:25:54.155Z",
       "quality_score": 1
     },
     {
@@ -5456,7 +5096,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.777Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -5480,7 +5120,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.758Z",
       "quality_score": 0.74
     },
     {
@@ -5504,7 +5144,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:56.026Z",
+      "updated_at": "2026-12-29T23:25:42.450Z",
       "quality_score": 1
     },
     {
@@ -5528,7 +5168,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:56.031Z",
+      "updated_at": "2026-12-29T23:25:42.454Z",
       "quality_score": 1
     },
     {
@@ -5552,7 +5192,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.658Z",
+      "updated_at": "2026-12-29T23:25:54.156Z",
       "quality_score": 1
     },
     {
@@ -5576,7 +5216,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.034Z",
+      "updated_at": "2026-12-29T23:25:53.027Z",
       "quality_score": 0.95
     },
     {
@@ -5600,7 +5240,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.015Z",
+      "updated_at": "2026-12-29T23:26:08.857Z",
       "quality_score": 0.78
     },
     {
@@ -5624,7 +5264,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:05.777Z",
+      "updated_at": "2026-12-29T23:25:43.266Z",
       "quality_score": 0.74
     },
     {
@@ -5648,7 +5288,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:08.453Z",
+      "updated_at": "2026-12-29T23:25:51.067Z",
       "quality_score": 0.95
     },
     {
@@ -5672,7 +5312,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.034Z",
+      "updated_at": "2026-12-29T23:25:53.027Z",
       "quality_score": 0.95
     },
     {
@@ -5696,7 +5336,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:16.401Z",
+      "updated_at": "2026-12-29T23:25:56.152Z",
       "quality_score": 0.57
     },
     {
@@ -5744,7 +5384,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:41.224Z",
+      "updated_at": "2026-12-29T23:26:13.266Z",
       "quality_score": 0.75
     },
     {
@@ -5768,7 +5408,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.211Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -5792,7 +5432,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.211Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -5816,7 +5456,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:53.644Z",
+      "updated_at": "2026-12-29T23:26:16.921Z",
       "quality_score": 0.71
     },
     {
@@ -5840,7 +5480,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.211Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -5864,7 +5504,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:19.286Z",
+      "updated_at": "2026-12-29T23:25:57.555Z",
       "quality_score": 0.81
     },
     {
@@ -5888,7 +5528,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.758Z",
       "quality_score": 0.74
     },
     {
@@ -5912,7 +5552,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.658Z",
+      "updated_at": "2026-12-29T23:25:54.156Z",
       "quality_score": 1
     },
     {
@@ -5936,7 +5576,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.211Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -5960,7 +5600,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.211Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -5984,7 +5624,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:53.644Z",
+      "updated_at": "2026-12-29T23:26:16.921Z",
       "quality_score": 0.71
     },
     {
@@ -6008,7 +5648,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.658Z",
+      "updated_at": "2026-12-29T23:25:54.156Z",
       "quality_score": 1
     },
     {
@@ -6032,7 +5672,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:41.224Z",
+      "updated_at": "2026-12-29T23:26:13.266Z",
       "quality_score": 0.75
     },
     {
@@ -6056,7 +5696,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.658Z",
+      "updated_at": "2026-12-29T23:25:54.156Z",
       "quality_score": 1
     },
     {
@@ -6080,7 +5720,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.212Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -6104,7 +5744,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.212Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -6152,7 +5792,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.212Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -6176,7 +5816,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:41.224Z",
+      "updated_at": "2026-12-29T23:26:13.266Z",
       "quality_score": 0.75
     },
     {
@@ -6200,7 +5840,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.659Z",
+      "updated_at": "2026-12-29T23:25:54.156Z",
       "quality_score": 1
     },
     {
@@ -6224,7 +5864,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.659Z",
+      "updated_at": "2026-12-29T23:25:54.156Z",
       "quality_score": 1
     },
     {
@@ -6248,7 +5888,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:45.261Z",
+      "updated_at": "2026-12-29T23:26:12.004Z",
       "quality_score": 0.81
     },
     {
@@ -6272,7 +5912,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.212Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -6296,7 +5936,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.74
     },
     {
@@ -6320,7 +5960,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.659Z",
+      "updated_at": "2026-12-29T23:25:54.157Z",
       "quality_score": 1
     },
     {
@@ -6344,7 +5984,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:56.034Z",
+      "updated_at": "2026-12-29T23:25:42.458Z",
       "quality_score": 1
     },
     {
@@ -6368,7 +6008,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:08.454Z",
+      "updated_at": "2026-12-29T23:25:51.068Z",
       "quality_score": 0.98
     },
     {
@@ -6392,7 +6032,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.212Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -6416,7 +6056,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.212Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -6440,7 +6080,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.74
     },
     {
@@ -6464,7 +6104,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.212Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -6488,7 +6128,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.212Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -6512,7 +6152,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.019Z",
+      "updated_at": "2026-12-29T23:26:08.860Z",
       "quality_score": 0.78
     },
     {
@@ -6536,7 +6176,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.109Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
     },
     {
@@ -6560,7 +6200,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.212Z",
+      "updated_at": "2026-12-29T23:25:46.886Z",
       "quality_score": 0.74
     },
     {
@@ -6584,7 +6224,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.659Z",
+      "updated_at": "2026-12-29T23:25:54.157Z",
       "quality_score": 1
     },
     {
@@ -6608,7 +6248,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.212Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -6632,7 +6272,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.74
     },
     {
@@ -6656,7 +6296,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.74
     },
     {
@@ -6680,7 +6320,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.213Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -6704,7 +6344,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.023Z",
+      "updated_at": "2026-12-29T23:26:08.864Z",
       "quality_score": 0.78
     },
     {
@@ -6728,7 +6368,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.213Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -6752,7 +6392,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:53.645Z",
+      "updated_at": "2026-12-29T23:26:16.921Z",
       "quality_score": 0.71
     },
     {
@@ -6776,7 +6416,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.74
     },
     {
@@ -6800,7 +6440,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.660Z",
+      "updated_at": "2026-12-29T23:25:54.157Z",
       "quality_score": 1
     },
     {
@@ -6824,7 +6464,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.660Z",
+      "updated_at": "2026-12-29T23:25:54.157Z",
       "quality_score": 1
     },
     {
@@ -6848,7 +6488,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.029Z",
+      "updated_at": "2026-12-29T23:26:08.868Z",
       "quality_score": 0.78
     },
     {
@@ -6872,7 +6512,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.213Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -6896,7 +6536,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.034Z",
+      "updated_at": "2026-12-29T23:25:53.027Z",
       "quality_score": 0.73
     },
     {
@@ -6920,7 +6560,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.213Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -6944,7 +6584,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.660Z",
+      "updated_at": "2026-12-29T23:25:54.157Z",
       "quality_score": 1
     },
     {
@@ -6968,7 +6608,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.032Z",
+      "updated_at": "2026-12-29T23:26:08.871Z",
       "quality_score": 0.78
     },
     {
@@ -6992,7 +6632,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.213Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -7016,7 +6656,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.213Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -7040,7 +6680,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.661Z",
+      "updated_at": "2026-12-29T23:25:54.158Z",
       "quality_score": 1
     },
     {
@@ -7064,7 +6704,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.213Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -7088,7 +6728,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.660Z",
+      "updated_at": "2026-12-29T23:25:54.158Z",
       "quality_score": 1
     },
     {
@@ -7112,7 +6752,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.919Z",
+      "updated_at": "2026-12-29T23:25:44.757Z",
       "quality_score": 0.6
     },
     {
@@ -7136,7 +6776,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.661Z",
+      "updated_at": "2026-12-29T23:25:54.158Z",
       "quality_score": 1
     },
     {
@@ -7160,7 +6800,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.661Z",
+      "updated_at": "2026-12-29T23:25:54.158Z",
       "quality_score": 1
     },
     {
@@ -7184,7 +6824,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.213Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -7208,7 +6848,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.213Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -7232,7 +6872,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.109Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
     },
     {
@@ -7256,7 +6896,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.919Z",
+      "updated_at": "2026-12-29T23:25:44.757Z",
       "quality_score": 0.6
     },
     {
@@ -7280,7 +6920,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.661Z",
+      "updated_at": "2026-12-29T23:25:54.158Z",
       "quality_score": 1
     },
     {
@@ -7304,7 +6944,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:14.213Z",
+      "updated_at": "2026-12-29T23:25:46.887Z",
       "quality_score": 0.74
     },
     {
@@ -7328,7 +6968,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.920Z",
+      "updated_at": "2026-12-29T23:25:44.757Z",
       "quality_score": 0.6
     },
     {
@@ -7352,7 +6992,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.662Z",
+      "updated_at": "2026-12-29T23:25:54.158Z",
       "quality_score": 1
     },
     {
@@ -7376,7 +7016,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.036Z",
+      "updated_at": "2026-12-29T23:26:08.874Z",
       "quality_score": 0.78
     },
     {
@@ -7400,7 +7040,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.040Z",
+      "updated_at": "2026-12-29T23:26:08.877Z",
       "quality_score": 0.78
     },
     {
@@ -7424,7 +7064,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.860Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.78
     },
     {
@@ -7448,7 +7088,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.78
     },
     {
@@ -7472,7 +7112,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.043Z",
+      "updated_at": "2026-12-29T23:26:08.880Z",
       "quality_score": 0.78
     },
     {
@@ -7496,7 +7136,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.921Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.6
     },
     {
@@ -7520,7 +7160,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.047Z",
+      "updated_at": "2026-12-29T23:26:08.883Z",
       "quality_score": 0.78
     },
     {
@@ -7544,7 +7184,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -7568,7 +7208,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.109Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
     },
     {
@@ -7592,7 +7232,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.921Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.6
     },
     {
@@ -7616,7 +7256,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.662Z",
+      "updated_at": "2026-12-29T23:25:54.159Z",
       "quality_score": 1
     },
     {
@@ -7640,8 +7280,32 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:41.224Z",
+      "updated_at": "2026-12-29T23:26:13.266Z",
       "quality_score": 0.75
+    },
+    {
+      "id": "e29963f91fb20905263b",
+      "title": "浦島坂田船 Spring Tour 2027 -詠-",
+      "start_date": "2027-04-04",
+      "end_date": "",
+      "open_time": "16:00",
+      "start_time": "17:00",
+      "end_time": "",
+      "all_day": false,
+      "venue": "札幌文化芸術劇場 hitaru",
+      "venue_address": "",
+      "summary": "詳細は、後日ご案内致します",
+      "flyer_image_url": "https://wess.jp/wp/wp-content/uploads/2026/12/urashima.jpg",
+      "detail_url": "https://wess.jp/urashimasakatasen/",
+      "source_id": "wess-jp-concert-schedule",
+      "source_name": "WESS",
+      "source_url": "https://wess.jp/concert-schedule/",
+      "source_category": "WESS",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:52.176Z",
+      "quality_score": 0.74
     },
     {
       "id": "cb703f968550b21d7f48",
@@ -7664,7 +7328,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.050Z",
+      "updated_at": "2026-12-29T23:26:08.886Z",
       "quality_score": 0.78
     },
     {
@@ -7688,7 +7352,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.110Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
     },
     {
@@ -7712,7 +7376,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.921Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.6
     },
     {
@@ -7736,7 +7400,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -7760,7 +7424,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:46.462Z",
+      "updated_at": "2026-12-29T23:26:12.805Z",
       "quality_score": 0.81
     },
     {
@@ -7784,7 +7448,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.662Z",
+      "updated_at": "2026-12-29T23:25:54.159Z",
       "quality_score": 1
     },
     {
@@ -7808,7 +7472,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:41.224Z",
+      "updated_at": "2026-12-29T23:26:13.266Z",
       "quality_score": 0.75
     },
     {
@@ -7832,7 +7496,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.054Z",
+      "updated_at": "2026-12-29T23:26:08.889Z",
       "quality_score": 0.78
     },
     {
@@ -7856,7 +7520,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -7880,7 +7544,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.662Z",
+      "updated_at": "2026-12-29T23:25:54.159Z",
       "quality_score": 1
     },
     {
@@ -7904,7 +7568,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:56.035Z",
+      "updated_at": "2026-12-29T23:25:42.458Z",
       "quality_score": 1
     },
     {
@@ -7928,7 +7592,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -7952,7 +7616,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -7976,7 +7640,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8000,7 +7664,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8024,7 +7688,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8048,7 +7712,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:44:56.035Z",
+      "updated_at": "2026-12-29T23:25:42.459Z",
       "quality_score": 1
     },
     {
@@ -8072,7 +7736,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8096,7 +7760,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.058Z",
+      "updated_at": "2026-12-29T23:26:08.892Z",
       "quality_score": 0.78
     },
     {
@@ -8120,7 +7784,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8144,7 +7808,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:41.224Z",
+      "updated_at": "2026-12-29T23:26:13.266Z",
       "quality_score": 0.75
     },
     {
@@ -8168,7 +7832,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.921Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.6
     },
     {
@@ -8192,7 +7856,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.78
     },
     {
@@ -8216,7 +7880,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:54.784Z",
+      "updated_at": "2026-12-29T23:26:17.984Z",
       "quality_score": 0.71
     },
     {
@@ -8240,7 +7904,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.921Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.6
     },
     {
@@ -8264,7 +7928,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.663Z",
+      "updated_at": "2026-12-29T23:25:54.159Z",
       "quality_score": 1
     },
     {
@@ -8288,7 +7952,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8312,7 +7976,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8336,7 +8000,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.065Z",
+      "updated_at": "2026-12-29T23:26:08.899Z",
       "quality_score": 0.7
     },
     {
@@ -8360,7 +8024,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.66
     },
     {
@@ -8384,7 +8048,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.861Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8408,7 +8072,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.423Z",
+      "updated_at": "2026-12-29T23:26:02.493Z",
       "quality_score": 0.61
     },
     {
@@ -8432,7 +8096,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8456,7 +8120,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8480,7 +8144,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.78
     },
     {
@@ -8504,7 +8168,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8528,7 +8192,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.921Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.6
     },
     {
@@ -8552,7 +8216,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8576,7 +8240,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.176Z",
       "quality_score": 0.74
     },
     {
@@ -8600,7 +8264,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.921Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.6
     },
     {
@@ -8624,7 +8288,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:11.034Z",
+      "updated_at": "2026-12-29T23:25:53.027Z",
       "quality_score": 1
     },
     {
@@ -8648,7 +8312,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.663Z",
+      "updated_at": "2026-12-29T23:25:54.159Z",
       "quality_score": 1
     },
     {
@@ -8672,7 +8336,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:41.224Z",
+      "updated_at": "2026-12-29T23:26:13.266Z",
       "quality_score": 0.75
     },
     {
@@ -8696,7 +8360,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.177Z",
       "quality_score": 0.74
     },
     {
@@ -8720,7 +8384,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.177Z",
       "quality_score": 0.74
     },
     {
@@ -8744,7 +8408,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.663Z",
+      "updated_at": "2026-12-29T23:25:54.160Z",
       "quality_score": 1
     },
     {
@@ -8768,7 +8432,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.069Z",
+      "updated_at": "2026-12-29T23:26:08.902Z",
       "quality_score": 0.78
     },
     {
@@ -8792,7 +8456,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:41.224Z",
+      "updated_at": "2026-12-29T23:26:13.266Z",
       "quality_score": 0.75
     },
     {
@@ -8816,7 +8480,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.177Z",
       "quality_score": 0.74
     },
     {
@@ -8840,7 +8504,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.177Z",
       "quality_score": 0.74
     },
     {
@@ -8864,7 +8528,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.177Z",
       "quality_score": 0.74
     },
     {
@@ -8888,7 +8552,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.921Z",
+      "updated_at": "2026-12-29T23:25:44.759Z",
       "quality_score": 0.6
     },
     {
@@ -8912,7 +8576,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.177Z",
       "quality_score": 0.74
     },
     {
@@ -8936,7 +8600,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.177Z",
       "quality_score": 0.74
     },
     {
@@ -8960,7 +8624,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-27T22:04:28.921Z",
+      "updated_at": "2026-12-29T23:25:44.760Z",
       "quality_score": 0.6
     },
     {
@@ -8984,7 +8648,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.663Z",
+      "updated_at": "2026-12-29T23:25:54.160Z",
       "quality_score": 1
     },
     {
@@ -9008,7 +8672,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.177Z",
       "quality_score": 0.74
     },
     {
@@ -9032,8 +8696,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:22.862Z",
+      "updated_at": "2026-12-29T23:25:52.177Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "096cec53ceaf74fe829e",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-04-29",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027042901/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "934fa292b18f5009d7b9",
@@ -9056,7 +8744,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.073Z",
+      "updated_at": "2026-12-29T23:26:08.906Z",
       "quality_score": 0.78
     },
     {
@@ -9080,7 +8768,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.343Z",
+      "updated_at": "2026-12-29T23:25:54.591Z",
       "quality_score": 0.74
     },
     {
@@ -9104,7 +8792,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:02.722Z",
+      "updated_at": "2026-12-29T23:25:45.394Z",
       "quality_score": 0.89
     },
     {
@@ -9128,7 +8816,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.078Z",
+      "updated_at": "2026-12-29T23:26:08.909Z",
       "quality_score": 0.78
     },
     {
@@ -9152,7 +8840,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.343Z",
+      "updated_at": "2026-12-29T23:25:54.591Z",
       "quality_score": 0.74
     },
     {
@@ -9176,8 +8864,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:03.146Z",
+      "updated_at": "2026-12-29T23:25:45.708Z",
       "quality_score": 0.89
+    },
+    {
+      "id": "cac2e5ae6bfc32a0b26a",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-03",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027050301/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "8033e8461c07b3696e3b",
@@ -9200,8 +8912,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.343Z",
+      "updated_at": "2026-12-29T23:25:54.591Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "a5ce9f093839ab9e8c86",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-04",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027050401/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "d887b599444b0bf153d2",
@@ -9224,8 +8960,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.082Z",
+      "updated_at": "2026-12-29T23:26:08.913Z",
       "quality_score": 0.78
+    },
+    {
+      "id": "6751bdb2d9a7e2f71107",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-05",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027050501/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "8ea49ddb9e6ee1ff9b6e",
@@ -9248,7 +9008,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.664Z",
+      "updated_at": "2026-12-29T23:25:54.160Z",
       "quality_score": 1
     },
     {
@@ -9272,7 +9032,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:54.785Z",
+      "updated_at": "2026-12-29T23:26:17.984Z",
       "quality_score": 0.71
     },
     {
@@ -9296,7 +9056,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9320,7 +9080,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.343Z",
+      "updated_at": "2026-12-29T23:25:54.591Z",
       "quality_score": 0.78
     },
     {
@@ -9344,7 +9104,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.56
     },
     {
@@ -9368,7 +9128,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.78
     },
     {
@@ -9392,7 +9152,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.56
     },
     {
@@ -9416,8 +9176,56 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "b8ebb7281593dd6acc95",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-11",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027051101/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "28b488a09aa715bdd59e",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-12",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027051201/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "17072919832df0f01810",
@@ -9440,8 +9248,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.086Z",
+      "updated_at": "2026-12-29T23:26:08.916Z",
       "quality_score": 0.78
+    },
+    {
+      "id": "6c5978eaf2aa4380fc1e",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-13",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027051301/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "c262eb0eee28dfa69e99",
@@ -9464,7 +9296,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.089Z",
+      "updated_at": "2026-12-29T23:26:08.919Z",
       "quality_score": 0.78
     },
     {
@@ -9488,7 +9320,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9512,7 +9344,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9536,7 +9368,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9560,7 +9392,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.78
     },
     {
@@ -9584,7 +9416,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.093Z",
+      "updated_at": "2026-12-29T23:26:08.922Z",
       "quality_score": 0.78
     },
     {
@@ -9608,7 +9440,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9632,7 +9464,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9656,7 +9488,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9680,7 +9512,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9704,7 +9536,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9728,8 +9560,32 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:46.065Z",
+      "updated_at": "2026-12-29T23:26:12.404Z",
       "quality_score": 0.81
+    },
+    {
+      "id": "6a9486437e61fb6c6298",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-21",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027052101/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "1410a0ad56c3998e4ec4",
@@ -9752,7 +9608,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.78
     },
     {
@@ -9776,7 +9632,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.097Z",
+      "updated_at": "2026-12-29T23:26:08.925Z",
       "quality_score": 0.78
     },
     {
@@ -9800,7 +9656,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.344Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9824,8 +9680,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.345Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "657b9e6bb77805b4847a",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-22",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027052201/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "3f70dca6bd89fc41f21e",
@@ -9848,7 +9728,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.345Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9872,8 +9752,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.345Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "837f5945e3647bb08850",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-23",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027052301/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "b0bf9bd53791bf44ac39",
@@ -9896,7 +9800,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.345Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9920,8 +9824,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.345Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "ddf9590e2a5706dcf50d",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-28",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027052801/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "dea60fd187e85cf9066c",
@@ -9944,7 +9872,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.345Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
     },
     {
@@ -9968,8 +9896,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.345Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "9f89547d872f92b16b79",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-29",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027052901/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
     },
     {
       "id": "2b2f84fafe2f1ca43e1a",
@@ -9992,8 +9944,56 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:30.345Z",
+      "updated_at": "2026-12-29T23:25:54.592Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "562fb521de506a4b0fe5",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-05-30",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027053001/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.760Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "0f261a523324626a3ba9",
+      "title": "北海道日本ハムファイターズ ホームゲーム（セ・パ交流戦）",
+      "start_date": "2027-06-01",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / セ・パ交流戦 / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027060101/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "e9c655d6d8917c9477f6",
@@ -10016,8 +10016,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:12.664Z",
+      "updated_at": "2026-12-29T23:25:54.160Z",
       "quality_score": 1
+    },
+    {
+      "id": "c741652489401d079c31",
+      "title": "北海道日本ハムファイターズ ホームゲーム（セ・パ交流戦）",
+      "start_date": "2027-06-02",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / セ・パ交流戦 / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027060201/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "45c9a9ce21fa69ac4578",
@@ -10040,8 +10064,32 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:45:46.683Z",
+      "updated_at": "2026-12-29T23:26:14.006Z",
       "quality_score": 0.81
+    },
+    {
+      "id": "3124e9791fb07cdbda13",
+      "title": "北海道日本ハムファイターズ ホームゲーム（セ・パ交流戦）",
+      "start_date": "2027-06-03",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / セ・パ交流戦 / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027060301/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "5f9a08d63829b3ebe527",
@@ -10064,7 +10112,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.558Z",
       "quality_score": 0.74
     },
     {
@@ -10088,7 +10136,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.558Z",
       "quality_score": 0.74
     },
     {
@@ -10112,7 +10160,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.100Z",
+      "updated_at": "2026-12-29T23:26:08.928Z",
       "quality_score": 0.78
     },
     {
@@ -10136,7 +10184,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.558Z",
       "quality_score": 0.74
     },
     {
@@ -10160,7 +10208,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.558Z",
       "quality_score": 0.74
     },
     {
@@ -10184,8 +10232,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.558Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "e7abecc7c2a1fa715ddf",
+      "title": "北海道日本ハムファイターズ ホームゲーム（セ・パ交流戦）",
+      "start_date": "2027-06-08",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / セ・パ交流戦 / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027060801/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "89f95d7b623a5acbf442",
@@ -10208,7 +10280,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.558Z",
       "quality_score": 0.74
     },
     {
@@ -10232,8 +10304,32 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:24.841Z",
+      "updated_at": "2026-12-29T23:26:02.627Z",
       "quality_score": 0.61
+    },
+    {
+      "id": "f7cb1d13f27371c579a6",
+      "title": "北海道日本ハムファイターズ ホームゲーム（セ・パ交流戦）",
+      "start_date": "2027-06-09",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / セ・パ交流戦 / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027060901/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "3ffa6b9167a4ebe12e46",
@@ -10256,8 +10352,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.558Z",
       "quality_score": 0.78
+    },
+    {
+      "id": "a1270180784e78c5bb72",
+      "title": "北海道日本ハムファイターズ ホームゲーム（セ・パ交流戦）",
+      "start_date": "2027-06-10",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / セ・パ交流戦 / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027061001/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "f382fcd07850bc575a95",
@@ -10280,7 +10400,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.559Z",
       "quality_score": 0.78
     },
     {
@@ -10304,7 +10424,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.558Z",
       "quality_score": 0.74
     },
     {
@@ -10328,8 +10448,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.558Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "abaea72852bd85e572ff",
+      "title": "北海道日本ハムファイターズ ホームゲーム（セ・パ交流戦）",
+      "start_date": "2027-06-11",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / セ・パ交流戦 / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027061101/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "7ee8dea2ad8c155d2825",
@@ -10352,7 +10496,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.559Z",
       "quality_score": 0.74
     },
     {
@@ -10376,8 +10520,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.690Z",
+      "updated_at": "2026-12-29T23:25:56.559Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "38f4b54d37a5b22a41a7",
+      "title": "北海道日本ハムファイターズ ホームゲーム（セ・パ交流戦）",
+      "start_date": "2027-06-12",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / セ・パ交流戦 / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027061201/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "9e1b2a8b68f8c8a9b6b1",
@@ -10400,8 +10568,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.691Z",
+      "updated_at": "2026-12-29T23:25:56.559Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "0f54c93b1f699aadcb1f",
+      "title": "北海道日本ハムファイターズ ホームゲーム（セ・パ交流戦）",
+      "start_date": "2027-06-13",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / セ・パ交流戦 / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027061301/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "74b71b3d51fc49edcb9c",
@@ -10424,7 +10616,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.104Z",
+      "updated_at": "2026-12-29T23:26:08.932Z",
       "quality_score": 0.78
     },
     {
@@ -10448,8 +10640,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.691Z",
+      "updated_at": "2026-12-29T23:25:56.559Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "ae0d30ec3953d5c82b45",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-06-25",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027062501/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "fabd812b9a900d40f80c",
@@ -10472,7 +10688,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.107Z",
+      "updated_at": "2026-12-29T23:26:08.935Z",
       "quality_score": 0.78
     },
     {
@@ -10496,8 +10712,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.691Z",
+      "updated_at": "2026-12-29T23:25:56.559Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "ed446eb81d5014dbff69",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-06-26",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027062601/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "a05ad0751911b53640a9",
@@ -10520,7 +10760,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.691Z",
+      "updated_at": "2026-12-29T23:25:56.559Z",
       "quality_score": 0.74
     },
     {
@@ -10544,8 +10784,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:34.691Z",
+      "updated_at": "2026-12-29T23:25:56.559Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "0f38bf46f240146f2874",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-06-27",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027062701/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.761Z",
+      "quality_score": 0.6
     },
     {
       "id": "789c123b8779d7841aff",
@@ -10568,7 +10832,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:38.317Z",
+      "updated_at": "2026-12-29T23:25:58.332Z",
       "quality_score": 0.78
     },
     {
@@ -10592,7 +10856,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:38.318Z",
+      "updated_at": "2026-12-29T23:25:58.332Z",
       "quality_score": 0.78
     },
     {
@@ -10616,8 +10880,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:38.318Z",
+      "updated_at": "2026-12-29T23:25:58.332Z",
       "quality_score": 0.78
+    },
+    {
+      "id": "b5a65b71659b7d4da738",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-02",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027070201/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
     },
     {
       "id": "9e0dd80c8ea18ef2c639",
@@ -10640,7 +10928,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:38.318Z",
+      "updated_at": "2026-12-29T23:25:58.332Z",
       "quality_score": 0.74
     },
     {
@@ -10664,8 +10952,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:38.318Z",
+      "updated_at": "2026-12-29T23:25:58.332Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "c6aacd19c093818c9111",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-03",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027070301/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
     },
     {
       "id": "7e373a96c19f516281d7",
@@ -10688,8 +11000,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:38.318Z",
+      "updated_at": "2026-12-29T23:25:58.332Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "947a56cc6e0f37339c51",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-04",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027070401/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
     },
     {
       "id": "c0a7a62f7faf5cabb899",
@@ -10712,7 +11048,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:54.785Z",
+      "updated_at": "2026-12-29T23:26:17.984Z",
       "quality_score": 0.71
     },
     {
@@ -10736,7 +11072,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:38.318Z",
+      "updated_at": "2026-12-29T23:25:58.332Z",
       "quality_score": 0.74
     },
     {
@@ -10760,7 +11096,7 @@
       "source_priority": "B",
       "source_priority_score": 2,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:54.785Z",
+      "updated_at": "2026-12-29T23:26:17.985Z",
       "quality_score": 0.71
     },
     {
@@ -10784,7 +11120,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:38.318Z",
+      "updated_at": "2026-12-29T23:25:58.332Z",
       "quality_score": 0.74
     },
     {
@@ -10808,8 +11144,80 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:38.318Z",
+      "updated_at": "2026-12-29T23:25:58.332Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "90aad7bbe8349494f85d",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-13",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027071301/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "a63848b5515e403f8944",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-14",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027071401/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "44c662e9d8d8bbc2f6d1",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-15",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027071501/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
     },
     {
       "id": "797a471e0440e473158c",
@@ -10832,7 +11240,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.114Z",
+      "updated_at": "2026-12-29T23:26:08.941Z",
       "quality_score": 0.78
     },
     {
@@ -10856,7 +11264,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:31.018Z",
+      "updated_at": "2026-12-29T23:26:05.614Z",
       "quality_score": 0.77
     },
     {
@@ -10880,8 +11288,104 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.118Z",
+      "updated_at": "2026-12-29T23:26:08.944Z",
       "quality_score": 0.78
+    },
+    {
+      "id": "3dea69942066e98fd5b1",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-24",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027072401/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "ba26ce6daaed311ea8d1",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-25",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027072501/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "97861a7b448a6571e1f8",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-27",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027072701/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "cba8f82340b14fe73553",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-28",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027072801/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
     },
     {
       "id": "779df574f519c395b1fd",
@@ -10904,8 +11408,32 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.110Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
+    },
+    {
+      "id": "d779bb08d14a0b6aaf16",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-30",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027073001/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
     },
     {
       "id": "114934af9dee03ed41c2",
@@ -10928,7 +11456,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:38.318Z",
+      "updated_at": "2026-12-29T23:25:58.332Z",
       "quality_score": 0.74
     },
     {
@@ -10952,7 +11480,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.124Z",
+      "updated_at": "2026-12-29T23:26:08.948Z",
       "quality_score": 0.78
     },
     {
@@ -10976,8 +11504,56 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:18.110Z",
+      "updated_at": "2026-12-29T23:26:03.417Z",
       "quality_score": 0.61
+    },
+    {
+      "id": "f53dcc5dd92cfafaa247",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-07-31",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027073101/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.762Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "2c403c07eb9e3b9bca44",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-08-01",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027080101/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
     },
     {
       "id": "85b29d6abc6b306bef04",
@@ -11000,7 +11576,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:40.369Z",
+      "updated_at": "2026-12-29T23:25:59.656Z",
       "quality_score": 0.74
     },
     {
@@ -11024,8 +11600,80 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:31.020Z",
+      "updated_at": "2026-12-29T23:26:05.615Z",
       "quality_score": 0.69
+    },
+    {
+      "id": "87a7c4664f7131f34d9d",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-08-06",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027080601/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "234ac688497efc198f37",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-08-07",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027080701/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "f2dc03498a617ca1161e",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-08-08",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027080801/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
     },
     {
       "id": "1114929a2a9145a9b6f4",
@@ -11048,8 +11696,128 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:31.019Z",
+      "updated_at": "2026-12-29T23:26:05.615Z",
       "quality_score": 0.65
+    },
+    {
+      "id": "b14cb9db493f223412bc",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-08-17",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027081701/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "cf00ff547258d96a6d8c",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-08-18",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027081801/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "1f736b8468dae33fe21e",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-08-19",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027081901/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "f71426edbc310fbb4b8f",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-08-24",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027082401/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "9d4728a8541328bca9fa",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-08-25",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027082501/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
     },
     {
       "id": "db1230992dfb3a6ea58d",
@@ -11072,8 +11840,104 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:40.370Z",
+      "updated_at": "2026-12-29T23:25:59.656Z",
       "quality_score": 0.74
+    },
+    {
+      "id": "deffc5407fa0ca663537",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-04",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027090401/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "c0f6c83ce5aec6b7482f",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-05",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027090501/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "64d7f2310a8d4544539a",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-06",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027090601/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "b0033671654b56134f70",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-09",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027090901/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
     },
     {
       "id": "9720a3442f2a96620323",
@@ -11096,7 +11960,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.451Z",
+      "updated_at": "2026-12-29T23:26:02.518Z",
       "quality_score": 0.76
     },
     {
@@ -11120,8 +11984,32 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.128Z",
+      "updated_at": "2026-12-29T23:26:08.952Z",
       "quality_score": 0.78
+    },
+    {
+      "id": "cbe7f0c812027afe9031",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-10",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027091001/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
     },
     {
       "id": "8271e9e43a9de24f6425",
@@ -11144,8 +12032,56 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.132Z",
+      "updated_at": "2026-12-29T23:26:08.955Z",
       "quality_score": 0.78
+    },
+    {
+      "id": "6ff0ecb56a3821a3dd2b",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-11",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027091101/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.763Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "fe1a1766445b679140e9",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-12",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027091201/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.764Z",
+      "quality_score": 0.6
     },
     {
       "id": "64844d2945006357673d",
@@ -11168,7 +12104,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:46.423Z",
+      "updated_at": "2026-12-29T23:26:01.199Z",
       "quality_score": 0.56
     },
     {
@@ -11192,8 +12128,104 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:27.135Z",
+      "updated_at": "2026-12-29T23:26:08.958Z",
       "quality_score": 0.78
+    },
+    {
+      "id": "97b782de16d443d8d176",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-17",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027091701/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.764Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "2a3f18470cb74005602c",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-18",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027091801/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.764Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "1c1d4a526757fbd775fd",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-19",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027091901/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.764Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "6ae594f6db3be9142091",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-20",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027092001/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.764Z",
+      "quality_score": 0.6
     },
     {
       "id": "414a1c444297b01f3447",
@@ -11216,7 +12248,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:46.423Z",
+      "updated_at": "2026-12-29T23:26:01.199Z",
       "quality_score": 0.74
     },
     {
@@ -11240,7 +12272,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:46.423Z",
+      "updated_at": "2026-12-29T23:26:01.199Z",
       "quality_score": 0.74
     },
     {
@@ -11264,7 +12296,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:46.423Z",
+      "updated_at": "2026-12-29T23:26:01.199Z",
       "quality_score": 0.78
     },
     {
@@ -11288,7 +12320,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:46.423Z",
+      "updated_at": "2026-12-29T23:26:01.199Z",
       "quality_score": 0.78
     },
     {
@@ -11312,8 +12344,56 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:16.584Z",
+      "updated_at": "2026-12-29T23:25:56.211Z",
       "quality_score": 0.61
+    },
+    {
+      "id": "7ef5a013f4c273fa9f06",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-27",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027092701/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.764Z",
+      "quality_score": 0.6
+    },
+    {
+      "id": "07705d4c8637447b0d2d",
+      "title": "北海道日本ハムファイターズ ホームゲーム",
+      "start_date": "2027-09-29",
+      "end_date": "",
+      "open_time": "",
+      "start_time": "",
+      "end_time": "",
+      "all_day": true,
+      "venue": "未定",
+      "venue_address": "北海道北広島市Fビレッジ1番地",
+      "summary": "ホームゲーム / 未定",
+      "flyer_image_url": "",
+      "detail_url": "https://www.fighters.co.jp/gamelive/result/2027092901/",
+      "source_id": "www-fighters-co-jp-game-calendar",
+      "source_name": "北海道日本ハムファイターズ 試合日程・結果カレンダー",
+      "source_url": "https://www.fighters.co.jp/game/calendar/",
+      "source_category": "スポーツ興行（一次）",
+      "source_priority": "S",
+      "source_priority_score": 4,
+      "extraction_method": "site_rule",
+      "updated_at": "2026-12-29T23:25:44.764Z",
+      "quality_score": 0.6
     },
     {
       "id": "aaf65c903b7a2b6b0d6c",
@@ -11336,7 +12416,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:48.768Z",
+      "updated_at": "2026-12-29T23:26:02.422Z",
       "quality_score": 0.74
     },
     {
@@ -11360,7 +12440,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:48.769Z",
+      "updated_at": "2026-12-29T23:26:02.422Z",
       "quality_score": 0.74
     },
     {
@@ -11384,7 +12464,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:51.532Z",
+      "updated_at": "2026-12-29T23:26:03.796Z",
       "quality_score": 0.56
     },
     {
@@ -11408,7 +12488,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:51.532Z",
+      "updated_at": "2026-12-29T23:26:03.796Z",
       "quality_score": 0.56
     },
     {
@@ -11432,7 +12512,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "heuristic",
-      "updated_at": "2026-12-29T01:44:53.458Z",
+      "updated_at": "2026-12-29T23:25:39.300Z",
       "quality_score": 0.74
     },
     {
@@ -11456,7 +12536,7 @@
       "source_priority": "A",
       "source_priority_score": 3,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:31.571Z",
+      "updated_at": "2026-12-29T23:26:06.474Z",
       "quality_score": 0.81
     },
     {
@@ -11480,7 +12560,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:51.532Z",
+      "updated_at": "2026-12-29T23:26:03.796Z",
       "quality_score": 0.78
     },
     {
@@ -11504,7 +12584,7 @@
       "source_priority": "S",
       "source_priority_score": 4,
       "extraction_method": "site_rule",
-      "updated_at": "2026-12-29T01:45:51.532Z",
+      "updated_at": "2026-12-29T23:26:03.796Z",
       "quality_score": 0.78
     }
   ]
